@@ -1,8 +1,1340 @@
 {
   "site_name": "Global Pulse — Multi-Niche News",
   "site_description": "Automatically updated summaries across 10 topics, refreshed around the clock.",
-  "last_updated": "2026-12-03T08:31:23.168517+00:00",
+  "last_updated": "2026-12-04T06:58:24.483514+00:00",
   "articles": [
+    {
+      "id": "dfd721b929d08c0086b2bc57",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "summary": "Investment firm T. Rowe Price has secured approximately $880 million for a new fund targeting late-stage private companies. The capital is intended for high-profile startups like Anthropic and Databricks as they prepare for potential public listings.",
+      "fetched_at": "2026-12-04T06:54:58.945977+00:00"
+    },
+    {
+      "id": "9d775c772d7cab831b0d7a8d",
+      "source": "TechCrunch Startups",
+      "category": "Startups",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "summary": "AI inference startup Baseten has secured $3 billion in new funding, bringing its total valuation to $30 billion. This capital injection arrives only six months after the company's previous major round and represents a more than twofold increase in its market value.",
+      "fetched_at": "2026-12-04T06:55:16.234093+00:00"
+    },
+    {
+      "id": "6bb93dc465594bc7da7de213",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+      "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+      "summary": "Advancements in quantum computing have led to Bitcoin being evaluated as nearly three times more risky than gold due to potential vulnerabilities in its cryptographic structure. Experts suggest that the future capability of quantum processors to compromise encryption poses a significant threat to the digital asset's long-term security. This technological concern contributes to a wider risk disparity between the leading cryptocurrency and traditional safe-haven assets.",
+      "fetched_at": "2026-12-04T06:55:32.145853+00:00"
+    },
+    {
+      "id": "8cfa141023d23368deb492d8",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Databricks: Associate Forward Deployed Engineer (FDE)",
+      "url": "https://weworkremotely.com/remote-jobs/databricks-associate-forward-deployed-engineer-fde",
+      "summary": "Databricks is recruiting an Associate Forward Deployed Engineer for a remote-friendly position based in Brazil. This early-career role focuses on developing and deploying data and artificial intelligence solutions for enterprise customers using the company’s platform. Successful candidates will work alongside senior engineers to build production-grade systems and technical architectures.",
+      "fetched_at": "2026-12-04T06:55:45.710812+00:00"
+    },
+    {
+      "id": "6e90afa7d97e0ef453848334",
+      "source": "Grist",
+      "category": "Climate",
+      "title": "Warren Buffett believed in climate change — and profited from its causes",
+      "url": "https://grist.org/business/warren-buffett-climate-legacy-coal-renewables-insurance/",
+      "summary": "Despite early public acknowledgments of climate change, Warren Buffett has built a significant portion of his wealth through investments in carbon-intensive industries. His conglomerate, Berkshire Hathaway, maintains a dual strategy of funding renewable energy projects while continuing to hold major stakes in fossil fuel companies.",
+      "fetched_at": "2026-12-04T06:55:56.400887+00:00"
+    },
+    {
+      "id": "69bdae65e3f8c87f1d740e28",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "36 Years Later, Kevin Bacon's Legendary Sci-Fi Thriller Is Free to Watch on YouTube",
+      "url": "https://www.polygon.com/tremors-free-youtube/",
+      "summary": "The 1990 sci-fi horror film *Tremors*, starring Kevin Bacon, is now available to stream for free on YouTube. The movie follows a small desert community's fight for survival against predatory underground creatures that hunt by sensing vibrations in the earth. This free release comes more than three decades after the film's original theatrical debut.",
+      "fetched_at": "2026-12-04T06:56:19.733817+00:00"
+    },
+    {
+      "id": "24e0050691a4add63e98b52a",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+      "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+      "summary": "Anthropic will be added to the Nasdaq-100 index shortly after its initial public offering. This move follows a period of substantial growth for the company's share price since its market entry.",
+      "fetched_at": "2026-12-04T06:56:45.704721+00:00"
+    },
+    {
+      "id": "6ee4600be2c85bc74118bc04",
+      "source": "ScienceDaily Health",
+      "category": "Health",
+      "title": "This popular fermented food could help flush nanoplastics from your body",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
+      "summary": "New research suggests that a specific bacterium found in kimchi can bind to nanoplastics and help move them through the digestive tract. In animal trials, mice receiving the probiotic excreted over twice the amount of plastic particles compared to those that did not. These results indicate a potential method for reducing plastic accumulation in the body through fermented food sources.",
+      "fetched_at": "2026-12-04T06:57:05.335641+00:00"
+    },
+    {
+      "id": "2a0c537d7c4c1d590728c94e",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "fetched_at": "2026-12-04T06:57:24.708473+00:00"
+    },
+    {
+      "id": "3ae082b0e4ff494bbe9a5774",
+      "source": "TechCrunch Startups",
+      "category": "Startups",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "summary": "AI development platforms Replit and Emergent are integrating advertising tools to help users market the software they create using automated coding features. While these integrations aim to help developers build an audience, industry observers are concerned the shift could lead to a significant increase in digital spam.",
+      "fetched_at": "2026-12-04T06:57:34.755950+00:00"
+    },
+    {
+      "id": "a1c692137053cf6d5bf7ea09",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+      "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+      "summary": "Advancements in quantum computing pose a potential security risk to roughly 7 million bitcoin currently stored in older, vulnerable wallet formats. These specific holdings are susceptible because their public keys are exposed, which could allow future high-powered machines to derive private keys and access the funds. To mitigate this threat, the network may eventually need to transition toward quantum-resistant cryptographic standards to ensure long-term security.",
+      "fetched_at": "2026-12-04T06:58:00.709508+00:00"
+    },
+    {
+      "id": "555132edfdb2e506840f1b83",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Abnormal: Major Account Executive - NYC/New Jersey",
+      "url": "https://weworkremotely.com/remote-jobs/abnormal-major-account-executive-nyc-new-jersey",
+      "summary": "Headquarters: Remote - USA About the Role As a Major Account Executive in NYC, you will serve as the primary driver of Abnormal AI’s relationships across approximately 20 accounts. You are responsible for all transaction...",
+      "fetched_at": "2026-12-04T06:58:05.344306+00:00"
+    },
+    {
+      "id": "c2f0653929ed6b3c85d67dfb",
+      "source": "Grist",
+      "category": "Climate",
+      "title": "How the courts could still sink Trump’s deep-sea mining plans",
+      "url": "https://grist.org/oceans/courts-trump-deep-sea-mining-plans-minerals/",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:09.917376+00:00"
+    },
+    {
+      "id": "080779b43f3d42cd4bbe96a9",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "Pokémon Emerald and Crystal Collection Officially Releasing for Series' 30th Anniversary",
+      "url": "https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/",
+      "summary": "A new video game collection featuring *Pokémon Emerald* and *Pokémon Crystal* has been officially announced. The bundle is scheduled to launch in commemoration of the Pokémon franchise's 30th anniversary.",
+      "fetched_at": "2026-12-04T06:58:24.063808+00:00"
+    },
+    {
+      "id": "77a0f2f15a4c1710d480e521",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+      "fetched_at": "2026-12-04T06:58:24.482820+00:00"
+    },
+    {
+      "id": "a68da6ca7f7e3c2269e8bcf3",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "fetched_at": "2026-12-04T06:58:24.482845+00:00"
+    },
+    {
+      "id": "a267601c51f88a2a0642c94b",
+      "source": "TechCrunch Startups",
+      "category": "Startups",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "fetched_at": "2026-12-04T06:58:24.482852+00:00"
+    },
+    {
+      "id": "54b2fd1857497b4230b50443",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+      "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.482859+00:00"
+    },
+    {
+      "id": "859df22b8ca94bc2742f80c1",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Abnormal: Machine Learning Engineer 1",
+      "url": "https://weworkremotely.com/remote-jobs/abnormal-machine-learning-engineer-1",
+      "summary": "Headquarters: Remote - Singapore About the Role Abnormal AI is seeking a Machine Learning Engineer - I (MLE) to join the Misdirected Email Detection (MED) team. The MED team plays a critical role in preventing accidental...",
+      "fetched_at": "2026-12-04T06:58:24.482868+00:00"
+    },
+    {
+      "id": "3702aacf39e7385c972154f0",
+      "source": "Grist",
+      "category": "Climate",
+      "title": "Heated rivalry: Climate change could produce a surplus of male alligators",
+      "url": "https://grist.org/science/heated-rivalry-climate-change-could-produce-a-surplus-of-male-alligators/",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.482874+00:00"
+    },
+    {
+      "id": "b0d407d85d6b8a787d68c1a4",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "10 beginner's tips to help your planet flourish in Petit Planet",
+      "url": "https://www.polygon.com/petit-planet-beginners-tips-tricks-guide/",
+      "summary": "Here's 10 things to know before you start the new cozy game, Petit Planet, including how to make money and make the most of what you have early on.",
+      "fetched_at": "2026-12-04T06:58:24.482883+00:00"
+    },
+    {
+      "id": "b988736a4726a5bee5c663fc",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "fetched_at": "2026-12-04T06:58:24.482890+00:00"
+    },
+    {
+      "id": "8889ddecfc51130cdce180f1",
+      "source": "TechCrunch Startups",
+      "category": "Startups",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "fetched_at": "2026-12-04T06:58:24.482902+00:00"
+    },
+    {
+      "id": "c9866bbd193090bfeb72ca55",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.482908+00:00"
+    },
+    {
+      "id": "e703cfc606f94fd4dfd43531",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Samsara: Digital Customer Success Manager, AI & Automation",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-digital-customer-success-manager-ai-automation",
+      "summary": "Headquarters: Remote - Austin; Remote - CA; Remote - Chicago; Remote - Dallas; Remote - Houston; Remote - Seattle Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that...",
+      "fetched_at": "2026-12-04T06:58:24.482917+00:00"
+    },
+    {
+      "id": "03a36100bccae4517fe96323",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "Should you start in the Hexia or Taffeh Galaxy in Petit Planet?",
+      "url": "https://www.polygon.com/petit-planet-hexia-taffeh-galaxy-which-to-pick/",
+      "summary": "Our guide lists the differences between the Hexia and Taffeh Galaxies in Petit Planet, so you can decide which you want to make your home in.",
+      "fetched_at": "2026-12-04T06:58:24.482929+00:00"
+    },
+    {
+      "id": "e383331defcbd0e8e70174b0",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+      "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+      "summary": "Roughly $4 out of every $10 in the S&amp;P 500 is riding directly on the AI buildout, according to one estimate",
+      "fetched_at": "2026-12-04T06:58:24.482938+00:00"
+    },
+    {
+      "id": "0894df82d1fbefe2e7b2a80d",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+      "fetched_at": "2026-12-04T06:58:24.482944+00:00"
+    },
+    {
+      "id": "66d9dcc55c1ca2ddb6ca4e52",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.482950+00:00"
+    },
+    {
+      "id": "97224a2bf7d6ed88fbc2d4a0",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Samsara: Customer Success Manager, Scale",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-manager-scale",
+      "summary": "Headquarters: Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on p...",
+      "fetched_at": "2026-12-04T06:58:24.482954+00:00"
+    },
+    {
+      "id": "72ce9420494be5c2c588fb14",
+      "source": "The Daily Star",
+      "category": "Bangladesh News",
+      "title": "Doha diary: A historian amid the Iran war",
+      "url": "https://www.thedailystar.net/slow-reads/wisdom/news/doha-diary-historian-amid-the-iran-war-4129306",
+      "summary": "Doha diary: A historian amid the Iran war miftahul@theda… Mon, 03/16/2026 - 11:04 Image Doha diary: A historian amid the Iran war (Renowned historian and author, Rila Mukherjee, was scheduled to fly from the USA to India...",
+      "fetched_at": "2026-12-04T06:58:24.482960+00:00"
+    },
+    {
+      "id": "39d34d892a81405c8e8a8171",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "How to rob ATMs in GTA 6",
+      "url": "https://www.polygon.com/gta-6-how-to-rob-atms-grand-theft-auto/",
+      "summary": "Robbing ATMs in GTA 6 requires a special truck mod and an item to disable dye packs, but you can rob ATMs on foot, too",
+      "fetched_at": "2026-12-04T06:58:24.482964+00:00"
+    },
+    {
+      "id": "34e2f464f1aa0016e7da0cf1",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+      "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+      "summary": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
+      "fetched_at": "2026-12-04T06:58:24.482968+00:00"
+    },
+    {
+      "id": "1140b1144abf86add4c6ad36",
+      "source": "TechCrunch Startups",
+      "category": "Startups",
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger rollup trend",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+      "fetched_at": "2026-12-04T06:58:24.482975+00:00"
+    },
+    {
+      "id": "4ba24b2ed0ffb29c80a9d0cf",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+      "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.482978+00:00"
+    },
+    {
+      "id": "195786cef57c10d82cf00697",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Pinterest: Data Science Manager II, Search Quality & Intelligence",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-data-science-manager-ii-search-quality-intelligence",
+      "summary": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifet...",
+      "fetched_at": "2026-12-04T06:58:24.482982+00:00"
+    },
+    {
+      "id": "93497df17cde0602c851d2d4",
+      "source": "Grist",
+      "category": "Climate",
+      "title": "Trump signed a bill that speeds up clean energy. Environmentalists hate it.",
+      "url": "https://grist.org/energy/congress-passed-a-bill-that-speeds-up-clean-energy-environmentalists-hate-it/",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.482985+00:00"
+    },
+    {
+      "id": "6c26c35377ebeabf627f26a1",
+      "source": "The Daily Star",
+      "category": "Bangladesh News",
+      "title": "André Béteille: A sociologist Bangladesh should read",
+      "url": "https://www.thedailystar.net/slow-reads/big-picture/news/andre-beteille-sociologist-bangladesh-should-read-4112931",
+      "summary": "André Béteille: A sociologist Bangladesh should read miftahul@theda… Tue, 02/24/2026 - 00:21 Image André Béteille: A sociologist Bangladesh should read My first encounter with the ideas of Professor André Béteille was in...",
+      "fetched_at": "2026-12-04T06:58:24.482990+00:00"
+    },
+    {
+      "id": "7ebca2f283f7880a6a64893f",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "Mouse: P.I. For Hire Officially Changes Setting in New Single-Player DLC",
+      "url": "https://www.polygon.com/mouse-pi-for-hire-the-invincible-trio-prequel-dlc/",
+      "summary": "Mouse: P.I. for Hire is getting a prequel DLC set during WW1 called The Invincible Trio.",
+      "fetched_at": "2026-12-04T06:58:24.482993+00:00"
+    },
+    {
+      "id": "53cc04f457bcfa05aa493872",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+      "fetched_at": "2026-12-04T06:58:24.483000+00:00"
+    },
+    {
+      "id": "ba6d10883725f79979954e5e",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+      "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.483005+00:00"
+    },
+    {
+      "id": "c8f3bb0c41c3c6de7c29cdb1",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Sezzle: Junior Software Engineer (Brazil)",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-brazil",
+      "summary": "Headquarters: Brazil, Remote The salary range for this role is $1,500 - $2,700 per month (Gross in USD)&nbsp; About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shoppin...",
+      "fetched_at": "2026-12-04T06:58:24.483009+00:00"
+    },
+    {
+      "id": "71faee763c5db48b00922540",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "Dishonored's Best Replacement Officially Returns as a Slay the Spire Clone",
+      "url": "https://www.polygon.com/thief-reign-of-ash-preview/",
+      "summary": "Thief: Reign of Ash revives a classic stealth game series as a card-based tactical roguelike rather than an immersive sim",
+      "fetched_at": "2026-12-04T06:58:24.483016+00:00"
+    },
+    {
+      "id": "d42adab542b77e84ecc781cb",
+      "source": "ScienceDaily Health",
+      "category": "Health",
+      "title": "A nutrient found in red meat and fitness supplements may fuel inflammation",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004239.htm",
+      "summary": "Yale researchers have discovered that L-carnitine, a nutrient abundant in red meat and popular fitness supplements, can unexpectedly amplify inflammation. In mice experiencing sepsis-like inflammation, the molecule activ...",
+      "fetched_at": "2026-12-04T06:58:24.483022+00:00"
+    },
+    {
+      "id": "1db43c87c7be6684efcd11eb",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+      "fetched_at": "2026-12-04T06:58:24.483026+00:00"
+    },
+    {
+      "id": "b1d0c96492d68cf641cd15ea",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.483031+00:00"
+    },
+    {
+      "id": "7b7a47501f2d873d0a85a039",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Keeper Security: Sales Engineer, DevOps",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-devops",
+      "summary": "Headquarters: Remote, US Description Keeper Security is hiring an experienced Sales Engineer, DevOps to join our B2B sales team. This is a 100% remote position from select locations, with an opportunity to work a hybrid ...",
+      "fetched_at": "2026-12-04T06:58:24.483035+00:00"
+    },
+    {
+      "id": "7be7b0aeb8150f4a1469cd2b",
+      "source": "The Daily Star",
+      "category": "Bangladesh News",
+      "title": "Fizz takes three in Mumbai rout",
+      "url": "https://www.thedailystar.net/sports/cricket/fizz-takes-three-mumbai-rout-1220587",
+      "summary": "Fizz takes three in Mumbai rout atique_anam@ya… Sun, 05/08/2016 - 20:23 Editor's Pick Star Interactive / You are not just feeling hot, Bangladesh is actually getting hotter 2 December 2026 • Interactive Stories Garment b...",
+      "fetched_at": "2026-12-04T06:58:24.483040+00:00"
+    },
+    {
+      "id": "33fb05033a2d2bcab797180c",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "Wizards of the Coast Just Bought a Fan-Favorite Tool for D&D Players",
+      "url": "https://www.polygon.com/wizards-of-the-coast-acquires-hero-forge-dnd-miniatures/",
+      "summary": "Wizards of the Coast is acquiring Hero Forge, the popular custom miniature creator, with plans to connect it more closely to D&amp;D.",
+      "fetched_at": "2026-12-04T06:58:24.483044+00:00"
+    },
+    {
+      "id": "f60dd9a8abcabc94fb360b4d",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
+      "url": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
+      "summary": "GameStop has put a vast collection of consoles, games and other gear up for auction on eBay. As bids reach $100 million, some fans say the collection belongs in a museum instead.",
+      "fetched_at": "2026-12-04T06:58:24.483048+00:00"
+    },
+    {
+      "id": "ecab38260035345575f032e5",
+      "source": "ScienceDaily Health",
+      "category": "Health",
+      "title": "Vitamin B12 may be far more important for healthy aging than we thought",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+      "summary": "Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism, muscle health, and aging. Their research reveals that B12 deficiency disrup...",
+      "fetched_at": "2026-12-04T06:58:24.483052+00:00"
+    },
+    {
+      "id": "cd9c1083a4c4b6e6dcfb2e59",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+      "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.483057+00:00"
+    },
+    {
+      "id": "39f83f1ecceb6a5cb9dd5f23",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Pinterest: Data Science Manager II, Content",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-data-science-manager-ii-content",
+      "summary": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifet...",
+      "fetched_at": "2026-12-04T06:58:24.483062+00:00"
+    },
+    {
+      "id": "14f6934ecffb27c7cf497bb7",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "ভারতে ‘ভেজাল’ মদপানে অন্তত ১৫ জনের মৃত্যু",
+      "url": "https://www.prothomalo.com/world/india/hs82datjsy",
+      "summary": "দুই সরকারি কর্মকর্তা জানান, এ ঘটনায় অন্তত ২১ জনকে হাসপাতালে ভর্তি করা হয়েছে। হাসপাতাল সূত্র জানিয়েছে, মৃতের সংখ্যা আরও বাড়তে পারে।",
+      "fetched_at": "2026-12-04T06:58:24.483068+00:00"
+    },
+    {
+      "id": "c88a730f0081514c853120f0",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "5 Perfect 'Far Side' Comics from the 1980s That Prove Gary Larson is a Genius",
+      "url": "https://www.polygon.com/far-side-best-comics-from-the-1980s-that-prove-gary-larson-is-a-genius/",
+      "summary": "The Far Side creator Gary Larson is a true genius and these five comic strips from the 1980s prove it.",
+      "fetched_at": "2026-12-04T06:58:24.483071+00:00"
+    },
+    {
+      "id": "b2fb9585b280426c08280d50",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens",
+      "url": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
+      "summary": "AI is coming for encryption, and the fix will be costly.",
+      "fetched_at": "2026-12-04T06:58:24.483075+00:00"
+    },
+    {
+      "id": "3f7370d65598497e3d74699b",
+      "source": "ScienceDaily Health",
+      "category": "Health",
+      "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+      "summary": "An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered blood pressure while re...",
+      "fetched_at": "2026-12-04T06:58:24.483079+00:00"
+    },
+    {
+      "id": "b77f3f83288b77062480f389",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "fetched_at": "2026-12-04T06:58:24.483083+00:00"
+    },
+    {
+      "id": "c409f466e9209a2d9b0b46c6",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+      "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.483087+00:00"
+    },
+    {
+      "id": "693314361d53f839e6066559",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Sezzle: Junior Software Engineer (Argentina)",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-argentina",
+      "summary": "Headquarters: Argentina, Remote The salary range for this role is $1,500 - $2,700 per month (Gross in USD)&nbsp; About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shop...",
+      "fetched_at": "2026-12-04T06:58:24.483091+00:00"
+    },
+    {
+      "id": "d26ab33380386c4cfc48594b",
+      "source": "Grist",
+      "category": "Climate",
+      "title": "The surprising climate benefits of modernizing air traffic control",
+      "url": "https://grist.org/transportation/the-surprising-climate-benefits-of-modernizing-air-traffic-control/",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.483094+00:00"
+    },
+    {
+      "id": "fa0993c372aa6634c0e09686",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "১৯৭১: পরাশক্তি ও জাতিসংঘের ভূমিকা কী ছিল",
+      "url": "https://www.prothomalo.com/opinion/column/ipme3jv8tj",
+      "summary": "অন্যদিকে ভারতীয় নেতৃত্বের সঙ্গে মার্কিন প্রশাসনের সম্পর্ক ছিল বেশ জটিল। নিক্সন মিসেস গান্ধীকে ব্যক্তিগতভাবে ঘৃণা করতেন।",
+      "fetched_at": "2026-12-04T06:58:24.483098+00:00"
+    },
+    {
+      "id": "5546573be19f8b39c904a6de",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "Prime Video's Official The Boys Replacement Reveals New Look at Series",
+      "url": "https://www.polygon.com/the-boys-vought-rising-tv-show-new-look-ccxp-2026/",
+      "summary": "The Boys prequel Vought Rising is coming to CCXP in Brazil, with a new look at Prime Video's 2027 series showcasing Soldier Boy and Stormfront.",
+      "fetched_at": "2026-12-04T06:58:24.483101+00:00"
+    },
+    {
+      "id": "a6ae635abe043a6456df1948",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "Anthropic shares reach a new high as cybersecurity fears spike",
+      "url": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
+      "summary": "Anthropic has called cybersecurity “one of our most important near-term opportunities.”",
+      "fetched_at": "2026-12-04T06:58:24.483105+00:00"
+    },
+    {
+      "id": "a69b0e7fa7c34ed5a310aafb",
+      "source": "ScienceDaily Health",
+      "category": "Health",
+      "title": "A single injection could help stop osteoarthritis in its tracks",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+      "summary": "Researchers have identified a powerful natural defender of cartilage that could open the door to new treatments for osteoarthritis. The protein, called SHP, prevents the activity of enzymes responsible for cartilage dest...",
+      "fetched_at": "2026-12-04T06:58:24.483109+00:00"
+    },
+    {
+      "id": "f56669ebf011cb6d4ecbd372",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "fetched_at": "2026-12-04T06:58:24.483113+00:00"
+    },
+    {
+      "id": "804b547f8c0f3cc582d11bbd",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "Sequoia backs new crypto trading tech platform Twilight",
+      "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.483118+00:00"
+    },
+    {
+      "id": "134d75027b04da9eab09bece",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Keeper Security: RFP Administrator",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-rfp-administrator",
+      "summary": "Headquarters: Remote, US Keeper is hiring an execution-oriented RFP Administrator. This can be a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the Chica...",
+      "fetched_at": "2026-12-04T06:58:24.483121+00:00"
+    },
+    {
+      "id": "e20b0f12b65f55c5de777daa",
+      "source": "Grist",
+      "category": "Climate",
+      "title": "Why this Atlantic hurricane season was utterly bonkers — in a good way",
+      "url": "https://grist.org/extreme-weather/why-this-atlantic-hurricane-season-was-utterly-bonkers-in-a-good-way/",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.483125+00:00"
+    },
+    {
+      "id": "35655b83e41f4e3d6504792c",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "এবার ডিসেম্বরেই প্রাথমিক ও মাধ্যমিকের শিক্ষার্থীদের নতুন বই দেওয়ার সিদ্ধান্ত",
+      "url": "https://www.prothomalo.com/bangladesh/6k00h2wgea",
+      "summary": "চতুর্থ ও ষষ্ঠ শ্রেণিতে যুক্ত হওয়া নতুন চার বই বাদে অন্যান্য শ্রেণির বই ছাপিয়ে উপজেলা পর্যায়ে সরবরাহও করা হয়েছে।",
+      "fetched_at": "2026-12-04T06:58:24.483129+00:00"
+    },
+    {
+      "id": "88573a1812a34b2b958951a6",
+      "source": "ScienceDaily Health",
+      "category": "Health",
+      "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+      "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientist...",
+      "fetched_at": "2026-12-04T06:58:24.483133+00:00"
+    },
+    {
+      "id": "17dac722d1dbbdded171c42b",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "YouTube TV’s base plan price is increasing by $7",
+      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+      "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+      "fetched_at": "2026-12-04T06:58:24.483136+00:00"
+    },
+    {
+      "id": "ddd40f530f090e77a43b9a74",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+      "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.483141+00:00"
+    },
+    {
+      "id": "e9ca63e29103452a42b2eb0a",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Rubrik Job Board: Senior Analyst, Sales Strategy & Operations - RubrikX",
+      "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-senior-analyst-sales-strategy-operations-rubrikx",
+      "summary": "Headquarters: Remote - United States We are looking for a strategic partner to support Rubrik's most exciting product launches. As a Sales Strategy &amp; Operations Leader for our Product Incubation team (RubrikX), you'l...",
+      "fetched_at": "2026-12-04T06:58:24.483145+00:00"
+    },
+    {
+      "id": "f04a6a2a6351121cb3f7a44e",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "শীত এলে ব্যাডমিন্টন, কেন সতর্কতা জরুরি",
+      "url": "https://www.prothomalo.com/lifestyle/health/v7q6wf441d",
+      "summary": "ভুল গ্রিপ ও বারবার কবজির ওপর চাপ প্রয়োগের কারণে কনুইয়ের বাইরের দিকে টেনিস এলবোর মতো সমস্যা হতে পারে।",
+      "fetched_at": "2026-12-04T06:58:24.483150+00:00"
+    },
+    {
+      "id": "29b962365434d273df45c1a6",
+      "source": "ScienceDaily Health",
+      "category": "Health",
+      "title": "This tiny Italian village may hold the secrets to living to 100",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061056.htm",
+      "summary": "A picturesque Sardinian village could be home to one of the longest-lived female populations on Earth. Researchers estimate that 13.8% of women in Bolotana who reach age 70 will live to 100, compared with just 3.6% in th...",
+      "fetched_at": "2026-12-04T06:58:24.483153+00:00"
+    },
+    {
+      "id": "7140d7a1961bec0efb289814",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+      "fetched_at": "2026-12-04T06:58:24.483157+00:00"
+    },
+    {
+      "id": "c29a93db5009a3da0fa44814",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.483162+00:00"
+    },
+    {
+      "id": "2259ddf49386c2d0e5cccd27",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Lattice: Tax Manager",
+      "url": "https://weworkremotely.com/remote-jobs/lattice-tax-manager",
+      "summary": "Headquarters: Remote Tax Manager at Lattice Lattice is seeking a hands-on Tax Manager to lead core tax provision, compliance, indirect tax, and tax planning activities across our U.S. and international operations. This r...",
+      "fetched_at": "2026-12-04T06:58:24.483166+00:00"
+    },
+    {
+      "id": "97f3bab9f78b0e5f7b133b9c",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "বাবা হলে মস্তিষ্কের আকার কমে, কমে টেস্টোস্টেরনও; নতুন গবেষণা",
+      "url": "https://www.bigganchinta.com/biology/rm4zgh2hrh",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.483171+00:00"
+    },
+    {
+      "id": "01c141b7eb5957f1b01fdb71",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+      "summary": "Pillowfort will be available to users aged 18 and above at launch.",
+      "fetched_at": "2026-12-04T06:58:24.483176+00:00"
+    },
+    {
+      "id": "4fec1a160172e02966337213",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+      "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.483181+00:00"
+    },
+    {
+      "id": "226e074650edc48d8e935ab0",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Airbnb: Staff iOS Engineer, App Foundation",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-ios-engineer-app-foundation",
+      "summary": "Headquarters: Remote, USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost ev...",
+      "fetched_at": "2026-12-04T06:58:24.483185+00:00"
+    },
+    {
+      "id": "d2ff799a480b2c86cdebe5fa",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "চা সমাচার",
+      "url": "https://www.prothomalo.com/fun/3883mvwuay",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.483191+00:00"
+    },
+    {
+      "id": "37bc4887b74392b9874d12b3",
+      "source": "ScienceDaily Health",
+      "category": "Health",
+      "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+      "summary": "A single 20-minute workout can trigger a surge of activity in brain networks involved in learning and memory. Using implanted electrodes, scientists directly observed exercise-induced bursts of brain waves traveling from...",
+      "fetched_at": "2026-12-04T06:58:24.483194+00:00"
+    },
+    {
+      "id": "9de7898a23aa2e4b45a82da6",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+      "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+      "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+      "fetched_at": "2026-12-04T06:58:24.483198+00:00"
+    },
+    {
+      "id": "e522312298445a2b8a3a9c04",
+      "source": "TechCrunch Startups",
+      "category": "Startups",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+      "fetched_at": "2026-12-04T06:58:24.483202+00:00"
+    },
+    {
+      "id": "9eea5d0754085f7ac504777f",
+      "source": "CoinDesk",
+      "category": "Crypto",
+      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.483205+00:00"
+    },
+    {
+      "id": "797736b21023af743772d459",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Lattice: Account Executive, Upmarket",
+      "url": "https://weworkremotely.com/remote-jobs/lattice-account-executive-upmarket",
+      "summary": "Headquarters: US Remote About the Role We are growing our team of driven, smart, and energetic account executives. This is an opportunity to accelerate growth on a winning team that is making a tangible difference in how...",
+      "fetched_at": "2026-12-04T06:58:24.483209+00:00"
+    },
+    {
+      "id": "4e4f0d73091c4b98562bef05",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "থানচি থেকে রুমা: চাঁদের আলোয় পাহাড়ি রাত, চোখের জলে বিদায়",
+      "url": "https://www.haal.fashion/travel/domestic/fl2z5wppu9",
+      "summary": "পূর্ণিমার আলোয় জুমঘরের বারান্দায় আড্ডা, অচেনা মানুষের মমতা আর বিদায়ের মুহূর্তে চোখের জল। থানচি–রুমা সার্কিট ট্রেকিংয়ের শেষ পর্বে পাহাড় শিখিয়েছে জীবনের অন্য পাঠ।",
+      "fetched_at": "2026-12-04T06:58:24.483214+00:00"
+    },
+    {
+      "id": "f152ec815df94ca6c1a6bc8c",
+      "source": "The Verge",
+      "category": "AI & Tech",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion e...",
+      "fetched_at": "2026-12-04T06:58:24.483220+00:00"
+    },
+    {
+      "id": "0671614241650803bd116024",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 471 # Comments: 94",
+      "fetched_at": "2026-12-04T06:58:24.483223+00:00"
+    },
+    {
+      "id": "8b071bd11b3812193ce096d9",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "বান্দরবানে নিখোঁজ তিন বিজিবি সদস্যের মরদেহ উদ্ধার",
+      "url": "https://www.prothomalo.com/bangladesh/district/baandrbaane-nikhonj-tin-bijibi-sdsyer-mrdeh-uddhaar",
+      "summary": "বান্দরবানে নিখোঁজ তিন বিজিবি সদস্যের মরদেহ উদ্ধার",
+      "fetched_at": "2026-12-04T06:58:24.483229+00:00"
+    },
+    {
+      "id": "ce67a96f7a705eeb370fe7d2",
+      "source": "The Verge",
+      "category": "AI & Tech",
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiate...",
+      "fetched_at": "2026-12-04T06:58:24.483234+00:00"
+    },
+    {
+      "id": "9e135327842b3f6452939b97",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LL...",
+      "fetched_at": "2026-12-04T06:58:24.483238+00:00"
+    },
+    {
+      "id": "b06f88a570b5a9768934cb39",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+      "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
+      "fetched_at": "2026-12-04T06:58:24.483243+00:00"
+    },
+    {
+      "id": "5a4c15729cfc84dd4a044a06",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "‘আমি ওয়ারেন বাফেটের ছেলে, একজন মানুষের আসলে কতটুকু সম্পদ দরকার?’",
+      "url": "https://www.prothomalo.com/world/kt88d829ma",
+      "summary": "বাবা ওয়ারেন বাফেটের জীবন, সম্পদ ও সাধারণ জীবনযাপনের অভিজ্ঞতা থেকে একজন মানুষের কতটা সম্পদ প্রয়োজন এবং তা সমাজে ফিরিয়ে দেওয়ার কথা লিখেছেন পিটার বাফেট।",
+      "fetched_at": "2026-12-04T06:58:24.483247+00:00"
+    },
+    {
+      "id": "ebb7b32b964b8336ddfe48a4",
+      "source": "The Verge",
+      "category": "AI & Tech",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standa...",
+      "fetched_at": "2026-12-04T06:58:24.483251+00:00"
+    },
+    {
+      "id": "b0dd6c42a817c1dc4838b620",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 442 # Comments: 187",
+      "fetched_at": "2026-12-04T06:58:24.483255+00:00"
+    },
+    {
+      "id": "890c6f008f5c5a8f2a1c9561",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Trump signs law making data centers pay their own grid costs",
+      "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands.",
+      "fetched_at": "2026-12-04T06:58:24.483258+00:00"
+    },
+    {
+      "id": "c73bac43f33f6da8a5adbd96",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "ঢাকায় ফ্রিজের কম্প্রেসর বিস্ফোরণ থেকে আগুন, দগ্ধ দুই নারীর মৃত্যু",
+      "url": "https://www.prothomalo.com/bangladesh/capital/pm83kjjs3e",
+      "summary": "গত বুধবার বিকেলে মান্ডার প্রথম গলির একটি চারতলা বাড়ির নিচতলার ভাড়া বাসায় ফ্রিজের কম্প্রেসর বিস্ফোরণ থেকে আগুনের ঘটনা ঘটে। এতে চার নারী দগ্ধ হন।",
+      "fetched_at": "2026-12-04T06:58:24.483262+00:00"
+    },
+    {
+      "id": "62c4726d08b410a123079a96",
+      "source": "The Verge",
+      "category": "AI & Tech",
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affa...",
+      "fetched_at": "2026-12-04T06:58:24.483266+00:00"
+    },
+    {
+      "id": "2a5b9102d793adc63ef478eb",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 384 # Comments: 67",
+      "fetched_at": "2026-12-04T06:58:24.483270+00:00"
+    },
+    {
+      "id": "d5567d9671fa35dcbe5a72a5",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.",
+      "fetched_at": "2026-12-04T06:58:24.483275+00:00"
+    },
+    {
+      "id": "ccccb2fc89bd8a78f95e2aff",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "ঢাকায় পাহাড়ি পোশাক, কৃষিপণ্য ও খাবারের শীতকালীন মেলা শুরু",
+      "url": "https://www.prothomalo.com/bangladesh/capital/5xs6f44lez",
+      "summary": "১০ পার্বত্য নারী উদ্যোক্তা তাঁদের ঐতিহ্যবাহী পোশাক, নিজেদের ডিজাইন করা পোশাক, অলংকার, ব্যাগ, হোম ডেকর, নিজেদের তৈরি প্রসাধনসামগ্রী ও বিভিন্ন কৃষিপণ্য নিয়ে অংশগ্রহণ করছেন।",
+      "fetched_at": "2026-12-04T06:58:24.483279+00:00"
+    },
+    {
+      "id": "5b4596f0aaf137d1377e79d0",
+      "source": "The Verge",
+      "category": "AI & Tech",
+      "title": "Congress to Jensen: Seriously?",
+      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable compani...",
+      "fetched_at": "2026-12-04T06:58:24.483283+00:00"
+    },
+    {
+      "id": "f90f571ccc8e8bcb4d804820",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 859 # Comments: 213",
+      "fetched_at": "2026-12-04T06:58:24.483287+00:00"
+    },
+    {
+      "id": "d9bfde079caedc300f7262f2",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+      "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Dunamu’s Kim Hyung-nyon cited excessive regulation and delays in the company’s planned merger as reasons for submitting his resignation.",
+      "fetched_at": "2026-12-04T06:58:24.483290+00:00"
+    },
+    {
+      "id": "3a76e2b6ef717374b25166eb",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "সেই টানা পাঁচ ছক্কার পর বিয়েতে ‘ছয় নম্বর ছক্কা’ পেলেন রিংকু, দেখতে গেলেন শাহরুখ খান",
+      "url": "https://www.prothomalo.com/sports/cricket/r7o1cjc8al",
+      "summary": "ভারত জাতীয় দলে খেলা রিংকু সিংয়ের বিয়েতে গিয়েছেন বলিউড কিংবদন্তি শাহরুখ খান।",
+      "fetched_at": "2026-12-04T06:58:24.483294+00:00"
+    },
+    {
+      "id": "9964f06baf99387e97f6ca23",
+      "source": "The Verge",
+      "category": "AI & Tech",
+      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. ...",
+      "fetched_at": "2026-12-04T06:58:24.483299+00:00"
+    },
+    {
+      "id": "6535ed9a4d1e7121674d3f53",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 790 # Comments: 268",
+      "fetched_at": "2026-12-04T06:58:24.483302+00:00"
+    },
+    {
+      "id": "0e12bfb12e0260127fa9893c",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+      "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Starknet targets a Q1 2027 mainnet launch as crypto industry leaders seek access to undisclosed findings on cryptographic vulnerabilities.",
+      "fetched_at": "2026-12-04T06:58:24.483305+00:00"
+    },
+    {
+      "id": "e06eab59580ef09ce1098492",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "সন্তানের সঙ্গে সম্পর্কের সেতুবন্ধন তৈরি করার কৌশল বা টিপস",
+      "url": "https://trust.prothomalo.com/activities/drug-abuse/cchlz69q6c",
+      "summary": "",
+      "fetched_at": "2026-12-04T06:58:24.483309+00:00"
+    },
+    {
+      "id": "941a37b6bc2354541a648630",
+      "source": "The Verge",
+      "category": "AI & Tech",
+      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down fro...",
+      "fetched_at": "2026-12-04T06:58:24.483313+00:00"
+    },
+    {
+      "id": "d47a5487bbeee9b86c5968fd",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "summary": "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 418 # Comments: 130",
+      "fetched_at": "2026-12-04T06:58:24.483316+00:00"
+    },
+    {
+      "id": "ce04750de1cc5c33b133d189",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+      "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Coinbase is accelerating quantum security upgrades as industry executives warn that security risks could reshape institutional crypto lending.",
+      "fetched_at": "2026-12-04T06:58:24.483355+00:00"
+    },
+    {
+      "id": "fbea3ae8d9a75ba92c17b0e1",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "মিথ্যা থাকে অন্ধকারে, আর সত্য ভালোবাসে আলো",
+      "url": "https://www.prothomalo.com/opinion/column/wxcfuwffyv",
+      "summary": "পরদিন সকালেই সে ব্যাংকে চলে গেল। গিয়ে দেখে বিশাল ভিড়। শুধু সে না, গ্রামের আরও অনেক মানুষ একই ভিডিও দেখে ভয় পেয়েছে।",
+      "fetched_at": "2026-12-04T06:58:24.483361+00:00"
+    },
+    {
+      "id": "57552e561e5017806153b3e3",
+      "source": "The Verge",
+      "category": "AI & Tech",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint ma...",
+      "fetched_at": "2026-12-04T06:58:24.483365+00:00"
+    },
+    {
+      "id": "6a06e532cd88db56d928c8fa",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html Comments URL: https://news.ycombinator.com/item?id=50748168 Points: 608 # Comments: 489",
+      "fetched_at": "2026-12-04T06:58:24.483368+00:00"
+    },
+    {
+      "id": "0c0465b4004e9faef788c7b3",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
+      "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Jensen Huang defended Nvidia’s export compliance and acknowledged chip smuggling as a senator sought subpoenas for its board members.",
+      "fetched_at": "2026-12-04T06:58:24.483372+00:00"
+    },
+    {
+      "id": "72e8b2504cbe8655ad51a413",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "কেএনএফের সঙ্গে গোলাগুলির পর নিখোঁজ তিন বিজিবি সদস্যের মরদেহ উদ্ধার",
+      "url": "https://www.prothomalo.com/bangladesh/district/p6qtlp3ha9",
+      "summary": "হাতিছড়া সীমান্তে নিখোঁজ থাকা চার বিজিবি সদস্যের মধ্যে তিনজনের মরদেহ উদ্ধার হয়েছে। নিখোঁজ অপর বিজিবি সদস্য এবং দুই বেসামরিক ব্যক্তির সন্ধানে তল্লাশি অভিযান চলছে।",
+      "fetched_at": "2026-12-04T06:58:24.483376+00:00"
+    },
+    {
+      "id": "d2809a7b60566b99ff7a0d03",
+      "source": "The Verge",
+      "category": "AI & Tech",
+      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+      "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the pr...",
+      "fetched_at": "2026-12-04T06:58:24.483381+00:00"
+    },
+    {
+      "id": "8d1ec3f22c991e67b4836e32",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 466 # Comments: 156",
+      "fetched_at": "2026-12-04T06:58:24.483385+00:00"
+    },
+    {
+      "id": "60d3b1cfb252d5650feafec8",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+      "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Crypto stocks fell sharply while cybersecurity and quantum computing shares rallied as investors weighed the security risks posed by advances in AI.",
+      "fetched_at": "2026-12-04T06:58:24.483388+00:00"
+    },
+    {
+      "id": "fe081c53667058d6e947c241",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+      "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+      "summary": "Article URL: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778 Comments URL: https://news.ycombinator.com/item?id=50747415 Points: 309 # Comments: 221",
+      "fetched_at": "2026-12-04T06:58:24.483394+00:00"
+    },
+    {
+      "id": "f96bdf5adf81b9e180a536a3",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+      "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
+      "fetched_at": "2026-12-04T06:58:24.483398+00:00"
+    },
+    {
+      "id": "9b9170dfa8b875868799ae9e",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "summary": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/ Comments URL: https://news.ycombinator.com/item?id=50756729 Points: 48 # Comments: 11",
+      "fetched_at": "2026-12-04T06:58:24.483401+00:00"
+    },
+    {
+      "id": "c2365ad2239a9f7c936bba5d",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "url": "https://www.grilled.media/feed-a-bee/",
+      "summary": "Article URL: https://www.grilled.media/feed-a-bee/ Comments URL: https://news.ycombinator.com/item?id=50746447 Points: 514 # Comments: 179",
+      "fetched_at": "2026-12-04T06:58:24.483405+00:00"
+    },
+    {
+      "id": "cd1a77f0186703ce7dffeed4",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Who gets paid when stablecoins reach Jamaica?",
+      "url": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Stablecoins can make it cheaper to send money home. For families in Jamaica, the savings could come down to the exchange rate and the fee to cash out.",
+      "fetched_at": "2026-12-04T06:58:24.483408+00:00"
+    },
+    {
+      "id": "ce4453718e847a60d1c0c239",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "summary": "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 60 # Comments: 2",
+      "fetched_at": "2026-12-04T06:58:24.483413+00:00"
+    },
+    {
+      "id": "e9f7861259f6f6b9656c702d",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Workers' share of economic pie has slid to less than 50%",
+      "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+      "summary": "Article URL: https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236 Comments URL: https://news.ycombinator.com/item?id=50745275 Points: 374 # Comments: 379",
+      "fetched_at": "2026-12-04T06:58:24.483416+00:00"
+    },
+    {
+      "id": "d8e2edcf233032b0e4eb22c3",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+      "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.",
+      "fetched_at": "2026-12-04T06:58:24.483419+00:00"
+    },
+    {
+      "id": "7cd7008c0a155fa7476e9daa",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "summary": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble Comments URL: https://news.ycombinator.com/item?id=50756365 Points: 90 # Comments: 74",
+      "fetched_at": "2026-12-04T06:58:24.483423+00:00"
+    },
+    {
+      "id": "cba112e2dc53adced4d73985",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "I wish we’d stop talking about how we’re going to cure cancer",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "summary": "Article URL: https://www.science.org/content/blog-post/stop-it-just-stop-it Comments URL: https://news.ycombinator.com/item?id=50744748 Points: 1260 # Comments: 788",
+      "fetched_at": "2026-12-04T06:58:24.483426+00:00"
+    },
+    {
+      "id": "8072c5ad9d206fe8380fdf9f",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Sky co-founder resigns as foundation director after liquidity crunch",
+      "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds.",
+      "fetched_at": "2026-12-04T06:58:24.483430+00:00"
+    },
+    {
+      "id": "0bd87658318da4a293803619",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "summary": "Article URL: https://blog.cloudflare.com/project-quantum-leap/ Comments URL: https://news.ycombinator.com/item?id=50744609 Points: 806 # Comments: 420",
+      "fetched_at": "2026-12-04T06:58:24.483435+00:00"
+    },
+    {
+      "id": "0a8d61bb8f838afa1099a6d7",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Crypto teams set timelines for quantum defenses after NSA warning",
+      "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.",
+      "fetched_at": "2026-12-04T06:58:24.483438+00:00"
+    },
+    {
+      "id": "37fb61ef7456cfbb1bf51fcf",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+      "summary": "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler Comments URL: https://news.ycombinator.com/item?id=50755297 Points: 35 # Comments: 14",
+      "fetched_at": "2026-12-04T06:58:24.483442+00:00"
+    },
+    {
+      "id": "3af8e048e09ad3e8c2fce650",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "url": "https://ai-killchain.airwars.org",
+      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 539 # Comments: 426",
+      "fetched_at": "2026-12-04T06:58:24.483445+00:00"
+    },
+    {
+      "id": "08719790e895ffe56eb1fb73",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+      "url": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.",
+      "fetched_at": "2026-12-04T06:58:24.483448+00:00"
+    },
+    {
+      "id": "7f0ba39dffda633647311734",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+      "url": "https://ctlogs.dev/",
+      "summary": "Article URL: https://ctlogs.dev/ Comments URL: https://news.ycombinator.com/item?id=50754944 Points: 29 # Comments: 2",
+      "fetched_at": "2026-12-04T06:58:24.483452+00:00"
+    },
+    {
+      "id": "581d7224c7128541c9c19a23",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "The post-quantum right answers for December 2026",
+      "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+      "summary": "Article URL: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/ Comments URL: https://news.ycombinator.com/item?id=50754649 Points: 25 # Comments: 11",
+      "fetched_at": "2026-12-04T06:58:24.483457+00:00"
+    },
+    {
+      "id": "848e0873f58e2d8a0d09ab6e",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "summary": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude Comments URL: https://news.ycombinator.com/item?id=50754549 Points: 135 # Comments: 135",
+      "fetched_at": "2026-12-04T06:58:24.483460+00:00"
+    },
+    {
+      "id": "2a6257abd561a9d1d0e7e1b6",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "summary": "https://www.reuters.com/world/china/us-senators-grill-nvidia... https://www.nytimes.com/2026/12/03/business/jensen-huang-sec... , https://archive.ph/6Yopp Comments URL: https://news.ycombinator.com/item?id=50753804 Point...",
+      "fetched_at": "2026-12-04T06:58:24.483476+00:00"
+    },
+    {
+      "id": "ad31500aeb74bb8b06e7e65a",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 272 # Comments: 202",
+      "fetched_at": "2026-12-04T06:58:24.483480+00:00"
+    },
+    {
+      "id": "25f22df11d6ac9a857f5302e",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Honeypots that hack the hacking agent back",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "summary": "Article URL: https://github.com/NebuSec/ArtexPot Comments URL: https://news.ycombinator.com/item?id=50752625 Points: 71 # Comments: 19",
+      "fetched_at": "2026-12-04T06:58:24.483484+00:00"
+    },
+    {
+      "id": "240031f71f738fe4916d2f4d",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 284 # Comments: 59",
+      "fetched_at": "2026-12-04T06:58:24.483487+00:00"
+    },
+    {
+      "id": "b3e28688c26a2e479dc1b859",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "summary": "Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901 Comments URL: https://news.ycombinator.com/item?id=50751763 Points: 150 # Comments: 53",
+      "fetched_at": "2026-12-04T06:58:24.483490+00:00"
+    },
     {
       "id": "fc1b8778fb56fa01bb266479",
       "source": "TechCrunch",
@@ -1370,1338 +2702,6 @@
       "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
       "summary": "Pure has secured $12.5 million in funding to develop a digital marketplace for trading precious metals. The platform aims to modernize the industry by offering a trading experience modeled after contemporary stock and prediction markets.",
       "fetched_at": "2026-12-02T06:21:13.941062+00:00"
-    },
-    {
-      "id": "c3fc97f5de8eaf0fae99b63c",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-      "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-      "summary": "Bitcoin continues to trade volatilely around the $60,000 threshold as a recent recovery in AI-linked sectors begins to falter. This market shift coincides with heightened pressure on Nvidia, which has dampened investor sentiment across both the technology and cryptocurrency markets.",
-      "fetched_at": "2026-12-02T06:21:21.829749+00:00"
-    },
-    {
-      "id": "abfe6fc7fe515a2f87d1d909",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Samsara: Customer Success Account Manager - Basic",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-basic",
-      "summary": "Headquarters: Remote - US Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things ...",
-      "fetched_at": "2026-12-02T06:21:29.238417+00:00"
-    },
-    {
-      "id": "1e83a35c8ca0093482b8a6c3",
-      "source": "Grist",
-      "category": "Climate",
-      "title": "The ocean is awash in data. The challenge is seeing what matters.",
-      "url": "https://grist.org/sponsored/the-ocean-is-awash-in-data-the-challenge-is-seeing-what-matters/",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:33.624129+00:00"
-    },
-    {
-      "id": "c51ce096a74621435333d426",
-      "source": "The Daily Star",
-      "category": "Bangladesh News",
-      "title": "Why Bangladesh must pivot to renewable energy now",
-      "url": "https://www.thedailystar.net/slow-reads/big-picture/news/why-bangladesh-must-pivot-renewable-energy-now-4184106",
-      "summary": "Why Bangladesh must pivot to renewable energy now khairul.jahin@… Tue, 05/26/2026 - 08:30 Image Why Bangladesh must pivot to renewable energy now There are moments in a nation’s history when a crisis does more than creat...",
-      "fetched_at": "2026-12-02T06:21:37.998622+00:00"
-    },
-    {
-      "id": "08d0cb088dc061c8399b1153",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "'Obsession' Sequel Officially Confirmed For 2027 Release — But There's a Catch",
-      "url": "https://www.polygon.com/obsession-2-sequel-nikki-curry-barker/",
-      "summary": "Filmmaker Curry Barker has confirmed that a sequel to the horror film *Obsession* is scheduled for a 2027 release. Although Barker originally considered an ending that would have killed off the protagonist, the follow-up will instead continue the character's story. The upcoming project is currently in development to expand upon the narrative established in the first movie.",
-      "fetched_at": "2026-12-02T06:21:48.059939+00:00"
-    },
-    {
-      "id": "f3ab978ac164b5ec14d1c292",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-      "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
-      "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the ...",
-      "fetched_at": "2026-12-02T06:21:48.466217+00:00"
-    },
-    {
-      "id": "984a473117a13cdaf0faca85",
-      "source": "ScienceDaily Health",
-      "category": "Health",
-      "title": "Scientists discover how Viagra may help stop cancer from spreading",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
-      "summary": "Viagra may help prevent cancer from spreading by cutting off cancer cells’ access to cholesterol, a resource essential for forming new tumors in distant organs. Researchers also discovered that combining Viagra with stat...",
-      "fetched_at": "2026-12-02T06:21:48.466239+00:00"
-    },
-    {
-      "id": "185aa2d1a5f9bda528c87d73",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
-      "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
-      "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
-      "fetched_at": "2026-12-02T06:21:48.466247+00:00"
-    },
-    {
-      "id": "0255abab8969a5b4f85ce3bb",
-      "source": "TechCrunch Startups",
-      "category": "Startups",
-      "title": "Khosla Ventures files to raise more than $6B across three new funds",
-      "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
-      "summary": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
-      "fetched_at": "2026-12-02T06:21:48.466252+00:00"
-    },
-    {
-      "id": "93790e4e7773c183df731991",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-      "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466257+00:00"
-    },
-    {
-      "id": "4bdc79b1b489486d6242a67d",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Maven Clinic: VP, Consultant Relations",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-vp-consultant-relations",
-      "summary": "Headquarters: Remote Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 emplo...",
-      "fetched_at": "2026-12-02T06:21:48.466264+00:00"
-    },
-    {
-      "id": "166a90175d258199c3efa6c1",
-      "source": "Grist",
-      "category": "Climate",
-      "title": "Switching to heat pumps could save Southern US households $252 a year",
-      "url": "https://grist.org/energy/switching-to-heat-pumps-could-save-southern-u-s-households-252-a-year/",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466270+00:00"
-    },
-    {
-      "id": "8f82d548d1595348892a59c3",
-      "source": "The Daily Star",
-      "category": "Bangladesh News",
-      "title": "The forgotten art of Bengali advertising",
-      "url": "https://www.thedailystar.net/slow-reads/focus/news/the-forgotten-art-bengali-advertising-4177626",
-      "summary": "The forgotten art of Bengali advertising miftahul@theda… Sun, 05/17/2026 - 14:05 Image The forgotten art of Bengali advertising I have never seen someone at a rustic village market, anklets jingling, shouting slogans for...",
-      "fetched_at": "2026-12-02T06:21:48.466276+00:00"
-    },
-    {
-      "id": "af8719cf7380d3e9ff52c4bf",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "Zelda: Ocarina of Time owes everything to a neglected GameCube masterpiece",
-      "url": "https://www.polygon.com/ocarina-remake-owes-twilight-princess/",
-      "summary": "While the Ocarina of Time remake initially drew ire for being “too realistic,” it continues the visual legacy of one of the series’ greatest titles",
-      "fetched_at": "2026-12-02T06:21:48.466282+00:00"
-    },
-    {
-      "id": "3795cb0898278f1d6dca6b42",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
-      "url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
-      "summary": "Executives bought stocks in their own companies in November at the highest rate in three years",
-      "fetched_at": "2026-12-02T06:21:48.466290+00:00"
-    },
-    {
-      "id": "a8243315c7cb777efd6384b5",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
-      "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
-      "summary": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
-      "fetched_at": "2026-12-02T06:21:48.466298+00:00"
-    },
-    {
-      "id": "f1e1548d5eef4e7edc59dcc0",
-      "source": "TechCrunch Startups",
-      "category": "Startups",
-      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-      "fetched_at": "2026-12-02T06:21:48.466304+00:00"
-    },
-    {
-      "id": "3411c705f1ff882c5c96b6e0",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-      "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466310+00:00"
-    },
-    {
-      "id": "782bf3445aa446895c1a5a79",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Maven Clinic: Strategic Growth Executive",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-strategic-growth-executive",
-      "summary": "Headquarters: New York, NY; Remote, US (Hub cities); Remote Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the comp...",
-      "fetched_at": "2026-12-02T06:21:48.466317+00:00"
-    },
-    {
-      "id": "bddcfd24fa8a936e36f83ac1",
-      "source": "Grist",
-      "category": "Climate",
-      "title": "Mother Nature shaped the Georgia coast. Its future is up to humans.",
-      "url": "https://grist.org/oceans/mother-nature-shaped-the-georgia-coast-its-future-is-up-to-humans/",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466323+00:00"
-    },
-    {
-      "id": "22ce796e1adfb92c993f09e4",
-      "source": "The Daily Star",
-      "category": "Bangladesh News",
-      "title": "India’s top-heavy boom and the lesson for Bangladesh",
-      "url": "https://www.thedailystar.net/slow-reads/big-picture/news/indias-top-heavy-boom-and-the-lesson-bangladesh-4168031",
-      "summary": "India’s top-heavy boom and the lesson for Bangladesh khairul.jahin@… Tue, 05/05/2026 - 11:54 Image India’s top-heavy boom and the lesson for Bangladesh During my 14 months as Minister (Press) at the Bangladesh High Commi...",
-      "fetched_at": "2026-12-02T06:21:48.466330+00:00"
-    },
-    {
-      "id": "0f2cde56f9b819e3f8f9db03",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "Diablo 4’s Best Replacement Is Officially Out in 2 Weeks",
-      "url": "https://www.polygon.com/path-exile-2-diablo-4-replacement-release/",
-      "summary": "Path of Exile 2 has been giving Diablo 4 a run for its money for a long time, but now it's here with a vengeance.",
-      "fetched_at": "2026-12-02T06:21:48.466337+00:00"
-    },
-    {
-      "id": "2f95bb482d801f77730193e8",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
-      "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-      "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-      "fetched_at": "2026-12-02T06:21:48.466344+00:00"
-    },
-    {
-      "id": "6552fc8be958bbb98a970278",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "fetched_at": "2026-12-02T06:21:48.466352+00:00"
-    },
-    {
-      "id": "d580b8f2772eedc569d06563",
-      "source": "TechCrunch Startups",
-      "category": "Startups",
-      "title": "Colossal Biosciences unveils 2 new dire wolf cubs as part of its de-extinction project",
-      "url": "https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/",
-      "summary": "These two new wolves come from a different donor cell line than Romulus, Remus, and Khaleesi, the three wolves Colossal genetically engineered to life a few years ago.",
-      "fetched_at": "2026-12-02T06:21:48.466358+00:00"
-    },
-    {
-      "id": "85429701378e2b9cdab7e0e7",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-      "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466363+00:00"
-    },
-    {
-      "id": "db312329df76fcf44eb68358",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Clover Health: Staff Product Manager, Longitudinal Patient Record",
-      "url": "https://weworkremotely.com/remote-jobs/clover-health-staff-product-manager-longitudinal-patient-record",
-      "summary": "Headquarters: Remote - USA At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we d...",
-      "fetched_at": "2026-12-02T06:21:48.466369+00:00"
-    },
-    {
-      "id": "74538221c0628b90228dc32e",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "10 Cozy Games for People Who Miss the Nintendo DS Era",
-      "url": "https://www.polygon.com/10-cozy-games-nintendo-ds-era/",
-      "summary": "The DS library had a whole cozy vibe going, but times have changed. Here are ten terrific games for newer platforms that retain that classic feel.",
-      "fetched_at": "2026-12-02T06:21:48.466380+00:00"
-    },
-    {
-      "id": "48dcf9386c78f610d2f4aa5b",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-      "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-      "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
-      "fetched_at": "2026-12-02T06:21:48.466386+00:00"
-    },
-    {
-      "id": "08a39b57603e37aa99b55cbb",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "fetched_at": "2026-12-02T06:21:48.466394+00:00"
-    },
-    {
-      "id": "d32e0d4b4b79cfe6a5859b68",
-      "source": "TechCrunch Startups",
-      "category": "Startups",
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-      "fetched_at": "2026-12-02T06:21:48.466400+00:00"
-    },
-    {
-      "id": "470ae76dfec00afd6f9b11d4",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-      "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466407+00:00"
-    },
-    {
-      "id": "398e6336ee6a19824d1ffcc9",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Modern Health: Provider Experience Associate",
-      "url": "https://weworkremotely.com/remote-jobs/modern-health-provider-experience-associate",
-      "summary": "Headquarters: Remote - US Modern Health&nbsp; Modern Health is a mental health benefits platform for employers. We are the first global mental health solution to offer employees access to one-on-one, group, and self-serv...",
-      "fetched_at": "2026-12-02T06:21:48.466413+00:00"
-    },
-    {
-      "id": "0eb5262627bdb63cfd7a582d",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "Call of Duty’s DMZ Mode is Finally Giving Fans What They Want",
-      "url": "https://www.polygon.com/modern-warfare-4-dmz-pve-mode-update/",
-      "summary": "Call of Duty’s DMZ mode is adding PvE lobbies in Hajin with Modern Warfare 4 Season 1 Reloaded, giving players a way to avoid PvP combat.",
-      "fetched_at": "2026-12-02T06:21:48.466426+00:00"
-    },
-    {
-      "id": "2b32f63db64442501dd7bb98",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-      "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-      "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-      "fetched_at": "2026-12-02T06:21:48.466433+00:00"
-    },
-    {
-      "id": "1005580b7d4a7478f7407653",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "fetched_at": "2026-12-02T06:21:48.466442+00:00"
-    },
-    {
-      "id": "2df0c6728a806b04f36753d3",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-      "url": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466453+00:00"
-    },
-    {
-      "id": "39429a1b5b91ba7556b3ccc6",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Clover Health: Senior Software Engineer (R&D)",
-      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d",
-      "summary": "Headquarters: Remote - USA At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&amp;D organization operates with high autonomy, fast delivery cadenc...",
-      "fetched_at": "2026-12-02T06:21:48.466459+00:00"
-    },
-    {
-      "id": "6dab789c64cc9e8b38f5a816",
-      "source": "Grist",
-      "category": "Climate",
-      "title": "How the bipartisan permitting bill could drive up natural gas exports",
-      "url": "https://grist.org/energy/how-the-bipartisan-permitting-bill-could-drive-up-natural-gas-exports/",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466465+00:00"
-    },
-    {
-      "id": "04348539d5de39dff33852a3",
-      "source": "The Daily Star",
-      "category": "Bangladesh News",
-      "title": "In praise of Mymensingh’s Bangla folk ballads",
-      "url": "https://www.thedailystar.net/slow-reads/slow-reads-special/news/praise-mymensinghs-bangla-folk-ballads-3004791",
-      "summary": "In praise of Mymensingh’s Bangla folk ballads mobidur@gmail.com Thu, 04/14/2022 - 00:00 Image Caption COLLAGE: KAZI AKIB BIN ASAD In praise of Mymensingh’s Bangla folk ballads Folk-ballads are living archives that repres...",
-      "fetched_at": "2026-12-02T06:21:48.466472+00:00"
-    },
-    {
-      "id": "5a0828b45a450fc1611b0e9b",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "'The Super Mario Galaxy Movie’ Soars to No. 1 on Netflix After Just One Day",
-      "url": "https://www.polygon.com/super-mario-galaxy-movie-streaming-success-netflix-december-2026/",
-      "summary": "The Super Mario Galaxy Movie has landed on Netflix and quickly claimed the No. 1 spot after earning more than $1 billion at the box office.",
-      "fetched_at": "2026-12-02T06:21:48.466478+00:00"
-    },
-    {
-      "id": "a0fef936c53616ae995c059c",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-      "fetched_at": "2026-12-02T06:21:48.466486+00:00"
-    },
-    {
-      "id": "0a69b154fb0d64d98acb4c99",
-      "source": "ScienceDaily Health",
-      "category": "Health",
-      "title": "Massive study of 8.8 million people links ultra-processed foods to eight major health risks",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014728.htm",
-      "summary": "A massive analysis involving more than 8.8 million people has uncovered troubling links between ultra-processed foods and eight major health outcomes, including cancer, heart disease, diabetes, and premature death. The m...",
-      "fetched_at": "2026-12-02T06:21:48.466492+00:00"
-    },
-    {
-      "id": "906cdc287c8d139124a8e307",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-      "fetched_at": "2026-12-02T06:21:48.466498+00:00"
-    },
-    {
-      "id": "25b4b56f30d1fa108521b2dc",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-      "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466507+00:00"
-    },
-    {
-      "id": "cba34fd70aa408ce1b58e3bd",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Pinterest: Sr. Manager, Ads Product Marketing- PerformanceAutomation",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-manager-ads-product-marketing-performanceautomation",
-      "summary": "Headquarters: Los Angeles, CA, US; San Francisco, CA, US; Chicago, IL, US; New York, NY, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new po...",
-      "fetched_at": "2026-12-02T06:21:48.466513+00:00"
-    },
-    {
-      "id": "9384e17cac8f97f759d05d19",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "14 Years Later, Michael Cain's Best Dark Knight Quote Is Still His Greatest of All Time",
-      "url": "https://www.polygon.com/michael-caines-best-batman-moment-was-about-facing-the-truth/",
-      "summary": "A look back at Alfred's heartbreaking Batman farewell, the wisdom of letting go, and a lesson I learned the hard way.",
-      "fetched_at": "2026-12-02T06:21:48.466525+00:00"
-    },
-    {
-      "id": "2498e07dd0767943ff6f84fa",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
-      "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
-      "summary": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
-      "fetched_at": "2026-12-02T06:21:48.466530+00:00"
-    },
-    {
-      "id": "8f921361bf4a565152f31c1a",
-      "source": "ScienceDaily Health",
-      "category": "Health",
-      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
-      "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, dis...",
-      "fetched_at": "2026-12-02T06:21:48.466536+00:00"
-    },
-    {
-      "id": "541199e17ba7d512ee926302",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "Meta’s Muse Charm is officially on sale",
-      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-      "fetched_at": "2026-12-02T06:21:48.466543+00:00"
-    },
-    {
-      "id": "0dcbf571d8c0fa7c7f52f45f",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-      "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466552+00:00"
-    },
-    {
-      "id": "371acf23d8ae7406e5749a55",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Reddit: Principal UX Engineer, Ads",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-ux-engineer-ads",
-      "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit u...",
-      "fetched_at": "2026-12-02T06:21:48.466559+00:00"
-    },
-    {
-      "id": "7cc40fa9fd9950d4a8af08c7",
-      "source": "Grist",
-      "category": "Climate",
-      "title": "Michigan just hit pause on a plan to update the controversial Line 5 oil pipeline",
-      "url": "https://grist.org/energy/michigan-line-5-permit-pause-straits-of-mackinac-oil-pipeline/",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466565+00:00"
-    },
-    {
-      "id": "93acf2d03ee2cbf6a6ca2ef2",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "কচ্ছপতলী আলোর পাঠশালায় শিক্ষকতার সুযোগ",
-      "url": "https://trust.prothomalo.com/activities/alor-school/x2t59jw1jr",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466572+00:00"
-    },
-    {
-      "id": "b96a230c143a5511f907c137",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "Steam's Hit 'Breaking Bad-Meets-GTA' Crime Sim Officially Coming to Xbox Game Pass",
-      "url": "https://www.polygon.com/xbox-game-pass-december-2026-schedule-1-new-leaving/",
-      "summary": "Schedule I, the open-world crime sim about becoming a drug lord, is coming to Xbox Game Pass in December 2026.",
-      "fetched_at": "2026-12-02T06:21:48.466578+00:00"
-    },
-    {
-      "id": "74ea844c134880dabcdd1976",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-      "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-      "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
-      "fetched_at": "2026-12-02T06:21:48.466586+00:00"
-    },
-    {
-      "id": "97b31bbba3b49de54f0c4c54",
-      "source": "ScienceDaily Health",
-      "category": "Health",
-      "title": "Turmeric supplements may not relieve arthritis pain after all",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014715.htm",
-      "summary": "Turmeric supplements may offer far less relief from knee osteoarthritis pain than previously believed, according to a new Cochrane review. Researchers also uncovered concerns about the trustworthiness of several clinical...",
-      "fetched_at": "2026-12-02T06:21:48.466593+00:00"
-    },
-    {
-      "id": "f0337a0650187459eb7abcfd",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-      "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466604+00:00"
-    },
-    {
-      "id": "200a62d1c60598969f43d3b3",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Pinterest: Sr. Machine Learning Engineer, Applied Science",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-machine-learning-engineer-applied-science",
-      "summary": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifet...",
-      "fetched_at": "2026-12-02T06:21:48.466610+00:00"
-    },
-    {
-      "id": "482b07d62b07c32610114ba5",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "এবার গম্ভীরকে খোঁচা শাস্ত্রীর, ‘ভারতের প্রধান কোচকে স্যালুট’",
-      "url": "https://www.prothomalo.com/sports/cricket/upqenb7ekk",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466620+00:00"
-    },
-    {
-      "id": "1a32c5b132445dbe44fbb484",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "GTA 6 Player Has Already Finished the World's First Nonlethal Run",
-      "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/",
-      "summary": "Grand Theft Auto 6 features ways to approach combat nonlethally, and one player just completed the game without fatally wounding anyone.",
-      "fetched_at": "2026-12-02T06:21:48.466625+00:00"
-    },
-    {
-      "id": "7b8837392d8811b4733dd306",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
-      "url": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
-      "summary": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
-      "fetched_at": "2026-12-02T06:21:48.466632+00:00"
-    },
-    {
-      "id": "16b53cfeec0c4299d65a9f5f",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-      "fetched_at": "2026-12-02T06:21:48.466640+00:00"
-    },
-    {
-      "id": "790b43c421c0bbdb9d71d778",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-      "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466648+00:00"
-    },
-    {
-      "id": "c12598a7587f811f3c098466",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Reddit: Principal Software Engineer, Infrastructure",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure",
-      "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit u...",
-      "fetched_at": "2026-12-02T06:21:48.466655+00:00"
-    },
-    {
-      "id": "851a2db66d6652881e55df43",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "রাজস্থানের রান্নাঘর থেকে ঢাকায়, স্বাদের গল্প শোনান শেফ বুদ্ধ রাম",
-      "url": "https://www.haal.fashion/face-to-face/8rdsnr4xg9",
-      "summary": "রাজস্থানের মরুপ্রান্তরের খাবার, শৈশবের পারিবারিক স্মৃতি আর পেশাদার রান্নাঘরের অভিজ্ঞতা—সব মিলিয়ে শেফ বুদ্ধ রাম গুজ্জারের রন্ধনজগৎ। ঢাকায় এক খাবার উৎসবে তাঁর সঙ্গে আলাপে উঠে এল ঐতিহ্য, স্বাদ ও স্বপ্নের গল্প।",
-      "fetched_at": "2026-12-02T06:21:48.466664+00:00"
-    },
-    {
-      "id": "008052cccae44422831cc9a0",
-      "source": "ScienceDaily Health",
-      "category": "Health",
-      "title": "Why some keto diets fuel inflammation instead of fighting it",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193110.htm",
-      "summary": "Not all ketogenic diets affect the body in the same way. Researchers discovered that certain saturated fats can trigger inflammation, while other types of fat tend to suppress it. The findings could resolve a longstandin...",
-      "fetched_at": "2026-12-02T06:21:48.466670+00:00"
-    },
-    {
-      "id": "a7da307d14042b39f0e67bd7",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "fetched_at": "2026-12-02T06:21:48.466677+00:00"
-    },
-    {
-      "id": "d24665fcaabad5a56856e6b1",
-      "source": "TechCrunch Startups",
-      "category": "Startups",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "fetched_at": "2026-12-02T06:21:48.466684+00:00"
-    },
-    {
-      "id": "860d086fdcdd15241545c586",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble",
-      "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466689+00:00"
-    },
-    {
-      "id": "309d25eb4a7c0f35e52ce79e",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Datadog: Enterprise Sales Engineer - SLED",
-      "url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-sled",
-      "summary": "Headquarters: California, USA, Remote; Colorado, USA, Remote; Oregon, USA, Remote; Texas, USA, Remote; Washington, USA, Remote As an Enterprise Sales Engineer, you'll partner with Sales to help customers understand the v...",
-      "fetched_at": "2026-12-02T06:21:48.466696+00:00"
-    },
-    {
-      "id": "f16badc1f5be44313bcd0cb4",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "যশোরে প্রেসিডেন্ট প্যারেড অনুষ্ঠানে যোগ দিয়েছেন প্রধানমন্ত্রী, যাবেন কুষ্টিয়ায়",
-      "url": "https://www.prothomalo.com/bangladesh/m3wyegf7bs",
-      "summary": "প্রধানমন্ত্রী পরে কুষ্টিয়া সফরে যাবেন। তিনি গঙ্গা-কপোতাক্ষ সেচ প্রকল্পের উদ্বোধন করবেন এবং ফ্যামিলি কার্ড, কৃষক কার্ড বিতরণের একটি অনুষ্ঠানে যোগ দেবেন।",
-      "fetched_at": "2026-12-02T06:21:48.466706+00:00"
-    },
-    {
-      "id": "7c375b55e11a2ad1c1ea8e56",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-      "fetched_at": "2026-12-02T06:21:48.466715+00:00"
-    },
-    {
-      "id": "809b7c34ab15f89c9151b9cd",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
-      "url": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466725+00:00"
-    },
-    {
-      "id": "ca54c7e663c55235a762b320",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Tailscale: Head of Legal",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-head-of-legal-1",
-      "summary": "Headquarters: Remote (United States) Thank you for considering Tailscale. If this job description resonates with you, please apply.&nbsp; Frequently cited statistics show that people who identify with historically margin...",
-      "fetched_at": "2026-12-02T06:21:48.466731+00:00"
-    },
-    {
-      "id": "f4f122f0391b632719038dcd",
-      "source": "Grist",
-      "category": "Climate",
-      "title": "A walkable city of tomorrow is growing in suburban Utah",
-      "url": "https://grist.org/cities/utah-city-walkable-growing-vineyard/",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466737+00:00"
-    },
-    {
-      "id": "4bba63f090339fd2738e3bfa",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "সিসিটিভি ফুটেজে দেখা গেল গ্রামীণ ব্যাংকে পেট্রলবোমা নিক্ষেপের দৃশ্য",
-      "url": "https://www.prothomalo.com/video/bangladesh/i9tnzzxp3p",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466744+00:00"
-    },
-    {
-      "id": "58a066b48b7fa175c170b013",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "Meta’s next social app, IRL, is designed to get people offline",
-      "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
-      "summary": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
-      "fetched_at": "2026-12-02T06:21:48.466753+00:00"
-    },
-    {
-      "id": "bc1dee4ee1443d2149e44c73",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466760+00:00"
-    },
-    {
-      "id": "4396b0f81535cff760411b38",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Tailscale: Head of Legal",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-head-of-legal",
-      "summary": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply.&nbsp; Frequently cited statistics show that people who identify with historically marginalized ...",
-      "fetched_at": "2026-12-02T06:21:48.466766+00:00"
-    },
-    {
-      "id": "b461e232c294385d999e6db9",
-      "source": "Grist",
-      "category": "Climate",
-      "title": "Voters are fed up with for-profit utilities, but they keep rejecting ‘public power’",
-      "url": "https://grist.org/elections/public-power-ballot-kitsap-county-washington-ann-arbor-michigan/",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466772+00:00"
-    },
-    {
-      "id": "dd35e76b7a797e84a8752de6",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "সম্পদ, জ্ঞান নাকি নিয়ত: আল্লাহর কাছে আসল মূল্য কোনটির",
-      "url": "https://www.prothomalo.com/religion/islam/cws3jlthol",
-      "summary": "সম্পদ, জ্ঞান ও নিয়তের এই সূক্ষ্ম হিসাবটি মহানবী মুহাম্মদ (সা.) একটি হাদিসে স্পষ্টভাবে তুলে ধরেছেন। তিনি বলেছেন, ‘দুনিয়া হলো চার শ্রেণির মানুষের জন্য...।’",
-      "fetched_at": "2026-12-02T06:21:48.466778+00:00"
-    },
-    {
-      "id": "08cc0f4cb49895bf033ca268",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
-      "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
-      "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
-      "fetched_at": "2026-12-02T06:21:48.466786+00:00"
-    },
-    {
-      "id": "63c43f9f21ac1fbfb934acdc",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "OpenAI struggles to close $20 billion round after cutting valuation",
-      "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466794+00:00"
-    },
-    {
-      "id": "0ccbbb9f5ee35c28bdbc9cad",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "GitLab: Customer Success Engineer",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer",
-      "summary": "Headquarters: Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and com...",
-      "fetched_at": "2026-12-02T06:21:48.466803+00:00"
-    },
-    {
-      "id": "3febc4bceb2e0d7760f67208",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "স্মৃতির ফ্রেমে গুন্টার গ্রাসের ঢাকা",
-      "url": "https://www.prothomalo.com/bangladesh/iyi5hzcy1b",
-      "summary": "আমি চেয়েছি দর্শকের চোখ যেন চারপাশের কোলাহলে হারিয়ে না গিয়ে সোজা গিয়ে পড়ে বিশ্বসাহিত্যের এই মহিরুহ এবং তাঁর স্ত্রী উটে গ্রুনার্টের সাবলীল উপস্থিতির ওপর।",
-      "fetched_at": "2026-12-02T06:21:48.466811+00:00"
-    },
-    {
-      "id": "54f84645702310ded0a80f6e",
-      "source": "The Verge",
-      "category": "AI & Tech",
-      "title": "Congress passed a giant infrastructure bill",
-      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-      "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is des...",
-      "fetched_at": "2026-12-02T06:21:48.466820+00:00"
-    },
-    {
-      "id": "43cbb3c56fc688a248bcf029",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Warren Buffett has died",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "summary": "https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet... Comments URL: https://news.ycombinator.com/item?id=50722317 Points: 1452 # Comments: 550",
-      "fetched_at": "2026-12-02T06:21:48.466827+00:00"
-    },
-    {
-      "id": "b7d4c2ee8f5fc8216c20fbc8",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "fetched_at": "2026-12-02T06:21:48.466834+00:00"
-    },
-    {
-      "id": "c460017e40c37f753a3b3aef",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "মারা গেছেন কিংবদন্তি মার্কিন ধনকুবের ওয়ারেন বাফেট",
-      "url": "https://www.prothomalo.com/video/international/i7ec4zektx",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466841+00:00"
-    },
-    {
-      "id": "2d6387f9219bd2dbccebbb78",
-      "source": "The Verge",
-      "category": "AI & Tech",
-      "title": "Jensen Huang’s congressional gauntlet is just getting started",
-      "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-      "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arriv...",
-      "fetched_at": "2026-12-02T06:21:48.466848+00:00"
-    },
-    {
-      "id": "1599be6a5b12ff9a137ed6a8",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo , https://huggingface.co/collections/Amazon-FMR/amazon-ergo Comments URL: https://news.ycombinator.com/item?id=507184...",
-      "fetched_at": "2026-12-02T06:21:48.466855+00:00"
-    },
-    {
-      "id": "e501b50ec82b3f875d6cc986",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
-      "url": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions.",
-      "fetched_at": "2026-12-02T06:21:48.466861+00:00"
-    },
-    {
-      "id": "5a09cfccfe0f5f28caff7d9f",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "ওয়ারেন বাফেট কত সম্পদ রেখে গেলেন",
-      "url": "https://www.prothomalo.com/business/world-business/kzq4gnmf93",
-      "summary": "বিশ্বের অন্যতম শীর্ষ ধনী ওয়ারেন বাফেট মৃত্যুর সময় আনুমানিক ১৫ হাজার ৭৫০ কোটি ডলারের সম্পদ রেখে গেছেন।",
-      "fetched_at": "2026-12-02T06:21:48.466867+00:00"
-    },
-    {
-      "id": "5748dde3d7c2f04e8cabd987",
-      "source": "The Verge",
-      "category": "AI & Tech",
-      "title": "Itch.io announces indie game festival after Steam cancellation",
-      "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-      "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events...",
-      "fetched_at": "2026-12-02T06:21:48.466874+00:00"
-    },
-    {
-      "id": "e13da60a9ae7320888092fd7",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Michael Caine has died",
-      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-      "summary": "https://www.bbc.com/news/live/cq99erdvv2v4t https://www.theguardian.com/film/2026/dec/01/michael-caine-a... https://www.nytimes.com/2026/12/01/movies/michael-caine-dead... , https://archive.is/bTKjQ Comments URL: https:/...",
-      "fetched_at": "2026-12-02T06:21:48.466879+00:00"
-    },
-    {
-      "id": "3e8ec1ffdc5c6faf42617842",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
-      "url": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Amazon is entering an open-weight AI market that are being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba.",
-      "fetched_at": "2026-12-02T06:21:48.466886+00:00"
-    },
-    {
-      "id": "64e668f6f71aa69ec601f0dc",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "মারা গেছেন কিংবদন্তি মার্কিন ধনকুবের ওয়ারেন বাফেট",
-      "url": "https://www.prothomalo.com/video/international/iou0hs06sv",
-      "summary": "",
-      "fetched_at": "2026-12-02T06:21:48.466892+00:00"
-    },
-    {
-      "id": "aad389947440a80c8218c3cf",
-      "source": "The Verge",
-      "category": "AI & Tech",
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from ear...",
-      "fetched_at": "2026-12-02T06:21:48.466898+00:00"
-    },
-    {
-      "id": "43cc771122edb2677fd3600c",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "summary": "Article URL: https://astral.sh/blog/ty-1.0 Comments URL: https://news.ycombinator.com/item?id=50717444 Points: 514 # Comments: 121",
-      "fetched_at": "2026-12-02T06:21:48.466904+00:00"
-    },
-    {
-      "id": "ccaf1c466d922116bdceef47",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
-      "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Buffett was a titan of finance and was dubbed the “Oracle of Omaha” for his decades of business success.",
-      "fetched_at": "2026-12-02T06:21:48.466911+00:00"
-    },
-    {
-      "id": "ab8f8cc927ec93e9494944f3",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "শহরগুলোর দিকে মুক্তিবাহিনী",
-      "url": "https://www.prothomalo.com/bangladesh/dy0lyibd9u",
-      "summary": "আগরতলার কাছেই আখাউড়া। আগের রাতে প্রচণ্ড যুদ্ধের পর মুক্তিযোদ্ধারা আজমপুর রেলস্টেশনের দক্ষিণ-পশ্চিমের এলাকা দখল করেছিলেন।",
-      "fetched_at": "2026-12-02T06:21:48.466917+00:00"
-    },
-    {
-      "id": "926fbd49e75e814bdaf7ea18",
-      "source": "The Verge",
-      "category": "AI & Tech",
-      "title": "Best Buy is selling physical movies in stores again",
-      "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
-      "summary": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling ...",
-      "fetched_at": "2026-12-02T06:21:48.466923+00:00"
-    },
-    {
-      "id": "b85cc5de603e3e86749ff8f3",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "summary": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache Comments URL: https://news.ycombinator.com/item?id=50717029 Points: 361 # Comments: 164",
-      "fetched_at": "2026-12-02T06:21:48.466929+00:00"
-    },
-    {
-      "id": "5f3edac04f07aadab80cf0f9",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
-      "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.",
-      "fetched_at": "2026-12-02T06:21:48.466936+00:00"
-    },
-    {
-      "id": "6bf294eeb5d4f11c91c7bfa9",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "‘রাবি স্টেডিয়াম খুবই সুন্দর, দারুণ পরিবেশে খেলা হবে,’ বললেন আলফাজ",
-      "url": "https://www.prothomalo.com/sports/football/itft7mfelk",
-      "summary": "শিক্ষার্থীদের মধ্যে এই ক্রীড়া–উদ্দীপনাকে আরও দীর্ঘায়িত করার ওপর গুরুত্ব দেন আয়োজক ও পৃষ্ঠপোষকেরা।",
-      "fetched_at": "2026-12-02T06:21:48.466960+00:00"
-    },
-    {
-      "id": "9b41086953a053b5c1cf29c0",
-      "source": "The Verge",
-      "category": "AI & Tech",
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI ...",
-      "fetched_at": "2026-12-02T06:21:48.466969+00:00"
-    },
-    {
-      "id": "836bee4c87e5ee87cff5c4a7",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Anthropic suspended us in the busiest week of the year",
-      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-      "summary": "Article URL: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/ Comments URL: https://news.ycombinator.com/item?id=50716345 Points: 457 # Comments: 339",
-      "fetched_at": "2026-12-02T06:21:48.466974+00:00"
-    },
-    {
-      "id": "e8d2339b970421fba694f6b4",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Binance admits delay in firing executive over suspicious transfers",
-      "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement.",
-      "fetched_at": "2026-12-02T06:21:48.466980+00:00"
-    },
-    {
-      "id": "459bc1e2515de5a8ef0117c2",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "কক্সবাজার সৈকতে আটকা পড়া সেই তিমি হাঙরটি মারা গেছে, যে কারণ বলছেন বিশেষজ্ঞরা",
-      "url": "https://www.prothomalo.com/bangladesh/district/kjoyosgqei",
-      "summary": "গতকাল বেলা আড়াইটার দিকে কক্সবাজারের কলাতলী সৈকতের কিছুটা দূরে সাগরের একটি ডুবোচরে আটকা পড়ে হাঙরটি। তখন হাঙরটি মাঝেমধ্যে লেজ ও মুখের পাখনা নাড়াচ্ছিল।",
-      "fetched_at": "2026-12-02T06:21:48.466987+00:00"
-    },
-    {
-      "id": "2b6affdcfab59551b7a4f7a8",
-      "source": "The Verge",
-      "category": "AI & Tech",
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and...",
-      "fetched_at": "2026-12-02T06:21:48.466993+00:00"
-    },
-    {
-      "id": "161202eb96df1914ae8010fc",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Cryptopocalypse",
-      "url": "https://www.argmin.net/p/cryptopocalypse",
-      "summary": "https://www.fastcompany.com/91650570/chaotic-rollout-anthrop... Comments URL: https://news.ycombinator.com/item?id=50716305 Points: 540 # Comments: 297",
-      "fetched_at": "2026-12-02T06:21:48.466999+00:00"
-    },
-    {
-      "id": "3846c587395d08b10037a55d",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
-      "url": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Two nominees who worked on US crypto legislation could restore bipartisan leadership at the CFTC, but the agency still faces regulatory and staffing challenges.",
-      "fetched_at": "2026-12-02T06:21:48.467006+00:00"
-    },
-    {
-      "id": "90b9a3fdb67d50068160ab23",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "দেশি মাছের আবাসে দাপট কমাতে সাকার মাছ ধরলেই মিলবে টাকা",
-      "url": "https://www.prothomalo.com/bangladesh/e8725knhau",
-      "summary": "দেশি মাছের আবাসে বাড়ছে আগ্রাসী সাকার মাছের দাপট। এ মাছ অপসারণে ৪ বছরে ২০ কোটি ৬০ লাখ টাকা ব্যয়ে প্রণোদনা দেবে মৎস্য অধিদপ্তর।",
-      "fetched_at": "2026-12-02T06:21:48.467012+00:00"
-    },
-    {
-      "id": "abd6f99fe0a5fe4d7c14a038",
-      "source": "The Verge",
-      "category": "AI & Tech",
-      "title": "Meta is launching a new app to help you find local events",
-      "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
-      "summary": "Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be available on iOS and on...",
-      "fetched_at": "2026-12-02T06:21:48.467017+00:00"
-    },
-    {
-      "id": "479d570ccbef0d53febf9d57",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Advent of Code 2026",
-      "url": "https://adventofcode.com/2026",
-      "summary": "Article URL: https://adventofcode.com/2026 Comments URL: https://news.ycombinator.com/item?id=50714945 Points: 748 # Comments: 5",
-      "fetched_at": "2026-12-02T06:21:48.467023+00:00"
-    },
-    {
-      "id": "f65475831513d66ca184d1e6",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
-      "url": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The Tennessee facility becomes Cypherpunk’s first wholly owned mining site as the company targets 25% of Zcash’s network hashrate.",
-      "fetched_at": "2026-12-02T06:21:48.467029+00:00"
-    },
-    {
-      "id": "bcfb9a9221b8469ceb833646",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "রাখাইনে জেনোসাইড: আইনি স্বীকৃতিকে ঘরে ফেরার পথে এগিয়ে নিতে হবে",
-      "url": "https://www.prothomalo.com/opinion/column/tvpx4irzze",
-      "summary": "১৯ নভেম্বর নেদারল্যান্ডসের দ্য হেগে আন্তর্জাতিক বিচার আদালতের (আইসিজে) একটি রায় শুধু রোহিঙ্গাদের দীর্ঘদিনের বঞ্চনা ও নিপীড়নের আনুষ্ঠানিক স্বীকৃতি দেয়নি, আন্তর্জাতিক আইনের ইতিহাসেও নতুন অধ্যায় তৈরি করেছে।",
-      "fetched_at": "2026-12-02T06:21:48.467036+00:00"
-    },
-    {
-      "id": "be43019d52a651d13ba77c2c",
-      "source": "The Verge",
-      "category": "AI & Tech",
-      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and...",
-      "fetched_at": "2026-12-02T06:21:48.467042+00:00"
-    },
-    {
-      "id": "21ea6edd328a85056ceee9d9",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-      "summary": "Article URL: https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/ Comments URL: https://news.ycombinator.com/item?id=50714812 Points: 407 # Comments: 173",
-      "fetched_at": "2026-12-02T06:21:48.467048+00:00"
-    },
-    {
-      "id": "baf0a2b0982be7b097dd2afe",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-      "url": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset.",
-      "fetched_at": "2026-12-02T06:21:48.467054+00:00"
-    },
-    {
-      "id": "7cbe595d846752d22ced5162",
-      "source": "The Verge",
-      "category": "AI & Tech",
-      "title": "Wrapped 2026: the annual app recaps are back again",
-      "url": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
-      "summary": "It&#8217;s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify bl...",
-      "fetched_at": "2026-12-02T06:21:48.467060+00:00"
-    },
-    {
-      "id": "454da1bf4ed1e4c24593714c",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Goals don't work. Rely on your values",
-      "url": "https://adam.ci/train/goals-do-not-work/",
-      "summary": "Article URL: https://adam.ci/train/goals-do-not-work/ Comments URL: https://news.ycombinator.com/item?id=50713342 Points: 455 # Comments: 172",
-      "fetched_at": "2026-12-02T06:21:48.467066+00:00"
-    },
-    {
-      "id": "ff55a2e59151be854e1d3597",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-      "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran.",
-      "fetched_at": "2026-12-02T06:21:48.467072+00:00"
-    },
-    {
-      "id": "537ee6207a0de38c5468063b",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Cognitive Surrender – Addyosmani.com",
-      "url": "https://addyosmani.com/blog/cognitive-surrender/",
-      "summary": "Article URL: https://addyosmani.com/blog/cognitive-surrender/ Comments URL: https://news.ycombinator.com/item?id=50724820 Points: 26 # Comments: 8",
-      "fetched_at": "2026-12-02T06:21:48.467078+00:00"
-    },
-    {
-      "id": "03f2c396f3103287774692d8",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Hetzner Inference API",
-      "url": "https://www.hetzner.com/ai/inference-api/",
-      "summary": "Article URL: https://www.hetzner.com/ai/inference-api/ Comments URL: https://news.ycombinator.com/item?id=50712416 Points: 537 # Comments: 175",
-      "fetched_at": "2026-12-02T06:21:48.467084+00:00"
-    },
-    {
-      "id": "8640beb93ab6654675c77d35",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "ECB digital euro initiative draws interest from 130 institutions",
-      "url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays.",
-      "fetched_at": "2026-12-02T06:21:48.467089+00:00"
-    },
-    {
-      "id": "ed31803c3f69eb403993710c",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "TinyGo 0.45.0 Released",
-      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-      "summary": "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0 Comments URL: https://news.ycombinator.com/item?id=50724771 Points: 55 # Comments: 5",
-      "fetched_at": "2026-12-02T06:21:48.467095+00:00"
-    },
-    {
-      "id": "428051e4abb9d2f6334c2018",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Bob's Company",
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "summary": "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/ Comments URL: https://news.ycombinator.com/item?id=50712373 Points: 489 # Comments: 284",
-      "fetched_at": "2026-12-02T06:21:48.467101+00:00"
-    },
-    {
-      "id": "e90c6408aa52424e999fc727",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
-      "url": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "In 2010, Bitcoin’s creator outlined two ways to recover from a broken hash function. Are those plans realistic and practical today?",
-      "fetched_at": "2026-12-02T06:21:48.467108+00:00"
-    },
-    {
-      "id": "988bac6de9552d229e13d5ad",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "OpenMono: The open-source mono font",
-      "url": "https://openmono.com/",
-      "summary": "Article URL: https://openmono.com/ Comments URL: https://news.ycombinator.com/item?id=50724381 Points: 78 # Comments: 25",
-      "fetched_at": "2026-12-02T06:21:48.467114+00:00"
-    },
-    {
-      "id": "29f110b5fe50cb6f2e6631e5",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Judge backs six-week deadline to return crypto from Binance hack",
-      "url": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Binance’s lawyers reported progress on asset-return agreements and said tens of thousands of wallet addresses have been served onchain.",
-      "fetched_at": "2026-12-02T06:21:48.467122+00:00"
-    },
-    {
-      "id": "05e1b331d169c7b5a11a8cbc",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Repository Is Maintained by the New Official Heretic Community",
-      "url": "https://github.com/Vinay-Umrethe/heretic",
-      "summary": "Article URL: https://github.com/Vinay-Umrethe/heretic Comments URL: https://news.ycombinator.com/item?id=50724245 Points: 94 # Comments: 11",
-      "fetched_at": "2026-12-02T06:21:48.467128+00:00"
-    },
-    {
-      "id": "5cce0cc7624ef943f9242032",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Best Buy putting 4k UHD discs back on store shelves",
-      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-      "summary": "Article URL: https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/ Comments URL: https://news.ycombinator.com/item?id=50707866 Points: 690 # Comments: 564",
-      "fetched_at": "2026-12-02T06:21:48.467134+00:00"
-    },
-    {
-      "id": "090747a93942b0fc848507f2",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-      "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors.",
-      "fetched_at": "2026-12-02T06:21:48.467141+00:00"
-    },
-    {
-      "id": "4c6f19118c997b5069512405",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 83 # Comments: 49",
-      "fetched_at": "2026-12-02T06:21:48.467146+00:00"
-    },
-    {
-      "id": "4f904208e3216d37c7ef2874",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
-      "url": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype.",
-      "fetched_at": "2026-12-02T06:21:48.467155+00:00"
-    },
-    {
-      "id": "459b42260f8322b549955be2",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-      "summary": "Article URL: https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/ Comments URL: https://news.ycombinator.com/item?id=50723511 Points: 187 # Comments: 127",
-      "fetched_at": "2026-12-02T06:21:48.467161+00:00"
-    },
-    {
-      "id": "6c0685a106aede3ca76328d0",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Finding your ISP router's credentials",
-      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
-      "summary": "Article URL: https://xetera.dev/article/finding-your-isp-routers-credentials Comments URL: https://news.ycombinator.com/item?id=50723105 Points: 54 # Comments: 25",
-      "fetched_at": "2026-12-02T06:21:48.467166+00:00"
-    },
-    {
-      "id": "7958b3ec40ce75d824e14084",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
-      "url": "https://www.microcontroland.org/en/projet.html",
-      "summary": "Article URL: https://www.microcontroland.org/en/projet.html Comments URL: https://news.ycombinator.com/item?id=50721509 Points: 27 # Comments: 2",
-      "fetched_at": "2026-12-02T06:21:48.467176+00:00"
-    },
-    {
-      "id": "a13925c301d6aba599df54f5",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-      "url": "https://caveman.so/news/introducing-caveling-2-mini",
-      "summary": "Article URL: https://caveman.so/news/introducing-caveling-2-mini Comments URL: https://news.ycombinator.com/item?id=50721160 Points: 110 # Comments: 14",
-      "fetched_at": "2026-12-02T06:21:48.467182+00:00"
-    },
-    {
-      "id": "6d231b23e832981f0bd8fcd5",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "The cost of a story, and how it’s gone since we removed the paywall",
-      "url": "https://www.sltrib.com/annual-report-2026/",
-      "summary": "Article URL: https://www.sltrib.com/annual-report-2026/ Comments URL: https://news.ycombinator.com/item?id=50721097 Points: 102 # Comments: 34",
-      "fetched_at": "2026-12-02T06:21:48.467188+00:00"
-    },
-    {
-      "id": "f27b8c71c9fbec3215fbd5db",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Unnatural Maths",
-      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-      "summary": "Article URL: https://www.lrb.co.uk/blog/2026/december/unnatural-maths Comments URL: https://news.ycombinator.com/item?id=50720969 Points: 94 # Comments: 43",
-      "fetched_at": "2026-12-02T06:21:48.467194+00:00"
-    },
-    {
-      "id": "03f86b0ac6b68fa18d495a88",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-      "summary": "https://2k.com/games/borderlands/news/borderlands-science/ Comments URL: https://news.ycombinator.com/item?id=50720734 Points: 209 # Comments: 72",
-      "fetched_at": "2026-12-02T06:21:48.467199+00:00"
-    },
-    {
-      "id": "ef5188cf9f1d06565194a0fc",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
-      "summary": "Article URL: https://spectrum.ieee.org/sram-memory-z2ram Comments URL: https://news.ycombinator.com/item?id=50720630 Points: 99 # Comments: 30",
-      "fetched_at": "2026-12-02T06:21:48.467205+00:00"
-    },
-    {
-      "id": "7f1be05918046f7dac79c616",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "ATProto's private data protocol is now in beta",
-      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "summary": "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live Comments URL: https://news.ycombinator.com/item?id=50719485 Points: 287 # Comments: 125",
-      "fetched_at": "2026-12-02T06:21:48.467211+00:00"
-    },
-    {
-      "id": "123700895e3ef5468a99dc77",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "summary": "Aries Global has secured $500 million in non-dilutive financing from General Catalyst to support its strategy of acquiring and modernizing software firms. The startup plans to use the new capital to pursue larger acquisitions and integrate artificial intelligence into its portfolio companies.",
-      "fetched_at": "2026-12-01T08:05:33.894778+00:00"
-    },
-    {
-      "id": "be95e3b827c49fd9ee5c5497",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-      "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-      "summary": "Bitcoin has returned to the $60,000 price point, accompanied by a 10% surge in Zcash's valuation. This upward movement followed the realization that security concerns regarding Anthropic's AI and its impact on encryption are currently only theoretical.",
-      "fetched_at": "2026-12-01T08:05:44.042590+00:00"
     }
   ]
 }
