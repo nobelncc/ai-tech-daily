@@ -1,8 +1,647 @@
 {
   "site_name": "Global Pulse — Multi-Niche News",
   "site_description": "Automatically updated summaries across 10 topics, refreshed around the clock.",
-  "last_updated": "2026-12-08T00:13:31.668953+00:00",
+  "last_updated": "2026-12-08T11:32:11.595627+00:00",
   "articles": [
+    {
+      "id": "dbb4e3265161262adfaa62e3",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "summary": "The startup Inco AI recently raised $45 million to develop agents that optimize the speed and cost of AI inference processes. Although the company offers its research to the public for free, it plans to maintain its competitive edge through deep engineering expertise and efficient hardware utilization.",
+      "fetched_at": "2026-12-08T11:28:59.607002+00:00"
+    },
+    {
+      "id": "c8f38dd5a2ed881761b6f5bd",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+      "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Following a $9.9 million exploit last week, Yuga Labs is preparing to restart the ApeChain network after completing internal tests on a new security patch. The fix is currently undergoing an external audit to ensure the platform's safety before it returns to full operation.",
+      "fetched_at": "2026-12-08T11:29:21.675318+00:00"
+    },
+    {
+      "id": "bfdce6bbf3a2349c3123bfd9",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Netrix Global: Project Manager",
+      "url": "https://weworkremotely.com/remote-jobs/netrix-global-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "summary": "Netrix Global is seeking a Project Manager to join its Services Transition Team based in Bulgaria. The role focuses on overseeing the onboarding process and implementation of managed services for both new and existing clients. Responsibilities include leading cross-functional teams to manage service startups, standalone technology projects, and the offboarding of services.",
+      "fetched_at": "2026-12-08T11:29:29.613139+00:00"
+    },
+    {
+      "id": "15e3679d66c4b23c625fdf3e",
+      "source": "Grist",
+      "category": "Climate",
+      "title": "The fight over America’s roadless forests goes beyond the trees themselves",
+      "url": "https://grist.org/regulation/the-fight-over-americas-roadless-forests-goes-beyond-the-trees-themselves/",
+      "summary": "Ongoing disputes over the protection of undeveloped sections of U.S. National Forests involve concerns that extend well beyond the preservation of timber. These legal and political battles also address the role of these lands in carbon sequestration and the recognition of Indigenous land rights. As a result, the management of roadless areas has become a focal point for broader discussions on climate policy and conservation.",
+      "fetched_at": "2026-12-08T11:29:52.612033+00:00"
+    },
+    {
+      "id": "7fe66e54a68cdedc70a34169",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "Epic Games Boss Shuts Down Talk of Halting AI Use After Fortnite Infinite Backlash",
+      "url": "https://www.polygon.com/fortnite-infinite-ai-backlash-epic-games-response/",
+      "summary": "Epic Games leadership has affirmed that the company will continue to utilize artificial intelligence in its projects despite recent player protests. This stance comes after the launch of Fortnite Infinite sparked a wave of criticism regarding the use of the technology in game development.",
+      "fetched_at": "2026-12-08T11:30:14.420578+00:00"
+    },
+    {
+      "id": "0934d45388831ddf5a5ff693",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "Move other lithium-ion. Thermal batteries are heating up.",
+      "url": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/",
+      "summary": "EarthEn has developed thermal battery technology designed to support the energy needs of data centers and industrial facilities. The company claims its storage solution is priced competitively with standard lithium-ion batteries.",
+      "fetched_at": "2026-12-08T11:30:36.091001+00:00"
+    },
+    {
+      "id": "70779c6bcc9f8648afb8525e",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+      "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Singapore’s DBS Bank has introduced digital gold tokens for retail customers, accessible through its mobile banking application. Each token is backed by one gram of physical bullion stored within the institution’s private vault in Singapore.",
+      "fetched_at": "2026-12-08T11:30:44.351054+00:00"
+    },
+    {
+      "id": "3882b0d3db95475f54e56c02",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Valsoft Corporation: IT Operations & Security Manager",
+      "url": "https://weworkremotely.com/remote-jobs/valsoft-corporation-it-operations-security-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "summary": "Valsoft Corporation is seeking an IT Operations & Security Manager to oversee infrastructure, security, and compliance across its Lighthouse Group software portfolio. The role involves managing cloud environments and security audits while leading the technical integration process for new business acquisitions. Additionally, the manager will handle daily operational tasks such as vendor coordination and hardware procurement for multiple subsidiary companies.",
+      "fetched_at": "2026-12-08T11:30:58.417604+00:00"
+    },
+    {
+      "id": "ffc6a9694c1c4c60d780578a",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "Marvel Studios Boss Officially Comments on the Use of AI in MCU Films",
+      "url": "https://www.polygon.com/kevin-feige-marvel-films-ai-use/",
+      "summary": "Marvel Studios head Kevin Feige recently clarified that the company has not incorporated artificial intelligence into any of its feature films thus far. These comments were made as the studio prepares for the production of the upcoming sequel, Avengers: Doomsday.",
+      "fetched_at": "2026-12-08T11:31:07.917025+00:00"
+    },
+    {
+      "id": "7112fe1c211e1c3ec7c3d344",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
+      "url": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
+      "summary": "The U.S. government is expanding its efforts to secure critical minerals by reportedly pursuing the development of a new domestic copper smelter. Officials are in talks with mining firms, including Glencore, to establish what would be the nation's third facility for processing the metal.",
+      "fetched_at": "2026-12-08T11:31:18.930569+00:00"
+    },
+    {
+      "id": "84a02ea6c92523a711e4314e",
+      "source": "TechCrunch Startups",
+      "category": "Startups",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "summary": "India has introduced more transparent guidelines for how international investors can claim tax treaty benefits within the country. This move follows prolonged industry advocacy and aims to provide greater regulatory certainty for global venture capital firms after recent tax-related disputes.",
+      "fetched_at": "2026-12-08T11:31:29.842456+00:00"
+    },
+    {
+      "id": "561535c70e5fd248ddecff30",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+      "url": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "BitTorrent creator Bram Cohen has proposed a new design for post-quantum Bitcoin signatures that could reduce their data footprint by approximately 41%. The method aims to shrink signature sizes to 3,429 bytes without increasing the computational requirements for signing or verification.",
+      "fetched_at": "2026-12-08T11:31:38.062539+00:00"
+    },
+    {
+      "id": "a83465e3d1c814dcf18b625b",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Valsoft Corporation: Chief of Staff to the Managing Director",
+      "url": "https://weworkremotely.com/remote-jobs/valsoft-corporation-chief-of-staff-to-the-managing-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "summary": "Valsoft Corporation is seeking a Chief of Staff to support the Managing Director of its TAG Software Group in overseeing a growing portfolio of technology firms. The role focuses on translating high-level strategy into operational results through the use of automation and data-driven decision-making. This position is designed for an analytical professional capable of managing diverse priorities and streamlining the execution of business goals.",
+      "fetched_at": "2026-12-08T11:31:47.308089+00:00"
+    },
+    {
+      "id": "834e360a7d29eabdd774a885",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "Magic's Biggest Commander Podcast Just Cut Ties With Jimmy Wong",
+      "url": "https://www.polygon.com/jimmy-wong-magic-command-zone-cut-racist-statements/",
+      "summary": "The Command Zone has cut ties with co-founder Jimmy Wong after 'racist' social media posts.",
+      "fetched_at": "2026-12-08T11:31:53.493159+00:00"
+    },
+    {
+      "id": "d1b0d34433a064738e3b7a9f",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+      "url": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+      "summary": "JPMorgan Chase has lowered its valuation target for a formerly high-performing equity market that has recently seen its value decline by nearly 50 percent. Although the firm maintains a positive long-term outlook on the artificial intelligence sector, analysts cited concerns regarding a potential slowdown in technology spending as a primary risk. This adjustment reflects growing investor caution over the sustainability of current market valuations tied to the AI boom.",
+      "fetched_at": "2026-12-08T11:32:11.595243+00:00"
+    },
+    {
+      "id": "055a8d275f644cf6f280b4ff",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+      "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
+      "fetched_at": "2026-12-08T11:32:11.595282+00:00"
+    },
+    {
+      "id": "38b52b72639967c47557681d",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Seeq: Senior Backend Software Engineer - AI",
+      "url": "https://weworkremotely.com/remote-jobs/seeq-senior-backend-software-engineer-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "summary": "Headquarters: United States Seeq builds advanced analytics software for customers in process manufacturing industries such as pharmaceuticals, mining, renewables, and energy — organizations with massive amounts of time-s...",
+      "fetched_at": "2026-12-08T11:32:11.595288+00:00"
+    },
+    {
+      "id": "409dcafffc400912712d7ecf",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "The R-Rated Batman Movie That Gets Bane Right Is Now Streaming on HBO Max",
+      "url": "https://www.polygon.com/batman-knightfall-part-1-streaming-hbo-max-bane-dark-knight-rises/",
+      "summary": "The faithful adaptation of the classic comic does justice to one of Batman's most terrifying villains.",
+      "fetched_at": "2026-12-08T11:32:11.595314+00:00"
+    },
+    {
+      "id": "777fb4f9012881cabe746453",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "The real reason ‘Sister, Sister’ star Tamera Mowry-Housley is building her dream farm in Napa Valley",
+      "url": "https://www.marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f?mod=mw_rss_topstories",
+      "summary": "“Sister, Sister” star Tamera Mowry-Housley is in the midst of a major home project in Napa Valley, Calif., where she’s building a farm for her family.",
+      "fetched_at": "2026-12-08T11:32:11.595317+00:00"
+    },
+    {
+      "id": "6aef40be2a6558fe9d396b80",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+      "url": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
+      "fetched_at": "2026-12-08T11:32:11.595326+00:00"
+    },
+    {
+      "id": "365237de55c35211bd137c92",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Miratech: Genesys Cloud Architect",
+      "url": "https://weworkremotely.com/remote-jobs/miratech-genesys-cloud-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "summary": "Headquarters: New York, NY, United States Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today...",
+      "fetched_at": "2026-12-08T11:32:11.595329+00:00"
+    },
+    {
+      "id": "5e8a6be0d734fb771a96a778",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves",
+      "url": "https://www.polygon.com/gta-6-capri-rich-boomers/",
+      "summary": "GTA 6’s fanciest small town, Capri, located on the west coast of Leonida, is indulgent, infuriating, and enviable at once.",
+      "fetched_at": "2026-12-08T11:32:11.595335+00:00"
+    },
+    {
+      "id": "f25db28999fdfafc6b21c263",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "Joe Jonas has sold his luxury condo in Brooklyn’s Olympia Dumbo tower for $6.5 million",
+      "url": "https://www.marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5?mod=mw_rss_topstories",
+      "summary": "Joe Jonas is saying goodbye to his speakeasy-inspired Brooklyn, N.Y., home after selling the 2,654-square-foot condominium for $6.5 million.",
+      "fetched_at": "2026-12-08T11:32:11.595339+00:00"
+    },
+    {
+      "id": "02e377bc9a271a6df9745a0a",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "ECP: Lead Software Engineer, Clinical",
+      "url": "https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "summary": "Headquarters: Chicago, Illinois, United States About ECP&nbsp; ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities. We're...",
+      "fetched_at": "2026-12-08T11:32:11.595348+00:00"
+    },
+    {
+      "id": "3887df169d7876d2286ab433",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+      "url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
+      "summary": "The research service Citrini finds late filers subsequently see their stock struggle",
+      "fetched_at": "2026-12-08T11:32:11.595356+00:00"
+    },
+    {
+      "id": "62962e00237fb025fd52f197",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+      "url": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
+      "fetched_at": "2026-12-08T11:32:11.595364+00:00"
+    },
+    {
+      "id": "657e1475d950b7d78f195088",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Hitachi Solutions: Finance & Operations Solution Lead",
+      "url": "https://weworkremotely.com/remote-jobs/hitachi-solutions-finance-operations-solution-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "summary": "Headquarters: London, England, United Kingdom Company Description About Hitachi Solutions&nbsp; Hitachi Solutions, Ltd. empowers sustainable business transformation through tailored advisory, consulting, and technology s...",
+      "fetched_at": "2026-12-08T11:32:11.595367+00:00"
+    },
+    {
+      "id": "eaa89b8a84e8c4d66293c511",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+      "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+      "summary": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
+      "fetched_at": "2026-12-08T11:32:11.595375+00:00"
+    },
+    {
+      "id": "538afe7a88ea82ccddcc8b37",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+      "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
+      "fetched_at": "2026-12-08T11:32:11.595382+00:00"
+    },
+    {
+      "id": "025cac4b078f1b18eb127d4d",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Valsoft Corporation: Sales Lead",
+      "url": "https://weworkremotely.com/remote-jobs/valsoft-corporation-sales-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "summary": "Headquarters: United States We build the software that providers supporting people with intellectual and developmental disabilities (IDD) use to run their services, and we need the leader who will rebuild how we market a...",
+      "fetched_at": "2026-12-08T11:32:11.595385+00:00"
+    },
+    {
+      "id": "153fe6a72b8b303d518afe4a",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+      "url": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.",
+      "fetched_at": "2026-12-08T11:32:11.595398+00:00"
+    },
+    {
+      "id": "4052d00b5929b4844a34fd5f",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Intermedia: Application Security Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/intermedia-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "summary": "Headquarters: United Kingdom About Intermedia &nbsp; Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXC...",
+      "fetched_at": "2026-12-08T11:32:11.595402+00:00"
+    },
+    {
+      "id": "979e31e421657df78fd685a6",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "গঙ্গা পানিবণ্টন চুক্তির মেয়াদ শেষ হবে ১২ ডিসেম্বর, এরপর কী হবে",
+      "url": "https://www.prothomalo.com/video/bangladesh/39olwn16yz",
+      "summary": "",
+      "fetched_at": "2026-12-08T11:32:11.595406+00:00"
+    },
+    {
+      "id": "86313cd64f320f49a92644b5",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+      "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
+      "fetched_at": "2026-12-08T11:32:11.595418+00:00"
+    },
+    {
+      "id": "ed5acb41ad6409fff0267db5",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Intermedia: DevOps Engineer - AWS",
+      "url": "https://weworkremotely.com/remote-jobs/intermedia-devops-engineer-aws?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "summary": "Headquarters: Portugal About Intermedia: Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of gr...",
+      "fetched_at": "2026-12-08T11:32:11.595421+00:00"
+    },
+    {
+      "id": "6563a2a03ab61828c57afa4d",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "গঙ্গা পানিবণ্টন চুক্তির মেয়াদ শেষ হবে ১২ ডিসেম্বর, এরপর কী হবে",
+      "url": "https://www.prothomalo.com/video/bangladesh/rthxwprdub",
+      "summary": "১৯৯৬ সালে স্বাক্ষরিত গঙ্গার পানিবণ্টন চুক্তির মেয়াদ শেষ হচ্ছে ১২ ডিসেম্বর। ভারত কেন আলোচনায় স্পষ্ট অবস্থান নিচ্ছে না?",
+      "fetched_at": "2026-12-08T11:32:11.595426+00:00"
+    },
+    {
+      "id": "cdcc2bc0104bc390484ec110",
+      "source": "MarketWatch Top Stories",
+      "category": "Finance",
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "fetched_at": "2026-12-08T11:32:11.595432+00:00"
+    },
+    {
+      "id": "809c7d31a1b2d281e4db9174",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Intermedia: Sr. DevOps Engineer 2  - Unite Services",
+      "url": "https://weworkremotely.com/remote-jobs/intermedia-sr-devops-engineer-2-unite-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "summary": "Headquarters: Portugal Senior DevOps Engineer – Unite Services &amp; Integrations Platform Are you looking for a company where YOUR VOICE is heard? Where can you MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work envi...",
+      "fetched_at": "2026-12-08T11:32:11.595441+00:00"
+    },
+    {
+      "id": "9dd8ba850c8b2b87e73ae25d",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "এক বৈঠক, তিন খসড়া",
+      "url": "https://www.prothomalo.com/bangladesh/50q6zpkp9d",
+      "summary": "খসড়ার ব্যাখ্যায় চীনের প্রতিনিধি বলেন, শুধু যুদ্ধবিরতি চেয়ে সৈন্য প্রত্যাহারের কথা না বলার তিনি দৃঢ়ভাবে বিরোধী। শুধু যুদ্ধবিরতির দাবি আসলে আগ্রাসনকে প্রশ্রয় ও উৎসাহ দেওয়া।",
+      "fetched_at": "2026-12-08T11:32:11.595445+00:00"
+    },
+    {
+      "id": "8f0d23e7bdb5fa07d1f44553",
+      "source": "TechCrunch Startups",
+      "category": "Startups",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+      "fetched_at": "2026-12-08T11:32:11.595452+00:00"
+    },
+    {
+      "id": "5c88cca58e70d5cc8194f2a4",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Grafana Labs: Sales Development Representative | France | Remote",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-sales-development-representative-france-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "summary": "Headquarters: France (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and opti...",
+      "fetched_at": "2026-12-08T11:32:11.595456+00:00"
+    },
+    {
+      "id": "2154f90e13b6bfc15dce5e81",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "কীভাবে অচেনা ব্যক্তি হয়ে গেলেন ছবিতে ধরা প্রথম মানুষ",
+      "url": "https://www.bondhushava.com/feature/nysqd3pn44",
+      "summary": "সকাল আটটায় তোলা ছবির নিচের বাঁ দিকের তৃতীয়াংশে, রাস্তার বাঁকের কাছে ফুটপাতে একজন মানুষ দাঁড়িয়ে। একটা পা বাক্সের ওপর তোলা। মনে হয় জুতা পলিশ করাচ্ছেন। পলিশওয়ালা ছবিতে আড়ালে। দাগের এই লোকটার ছবি তুলতে চাননি। কিন্তু প...",
+      "fetched_at": "2026-12-08T11:32:11.595461+00:00"
+    },
+    {
+      "id": "1de3844c67b8ad25332e2e6f",
+      "source": "TechCrunch Startups",
+      "category": "Startups",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+      "fetched_at": "2026-12-08T11:32:11.595467+00:00"
+    },
+    {
+      "id": "ba82aba5f28927351bc2512e",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Okta: Vice President of Enterprise Sales, East",
+      "url": "https://weworkremotely.com/remote-jobs/okta-vice-president-of-enterprise-sales-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "summary": "Headquarters: Massachusetts Remote; New York, New York, United States; Washington, District of Columbia, United States Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta se...",
+      "fetched_at": "2026-12-08T11:32:11.595471+00:00"
+    },
+    {
+      "id": "c9eff0ae2bf25e02801de3ac",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "সেই ব্রাদার্সকে আবাহনীর ‘সেভেন আপ’",
+      "url": "https://www.prothomalo.com/sports/football/zgvx37m2h4",
+      "summary": "ব্রাদার্সের এই হার একটু বাড়তি আলোচনারও জন্ম দিতে পারে। গত ২৮ অক্টোবর বাংলাদেশ ফুটবল লিগে এই ব্রাদার্সের কাছেই ৩-১ গোলে হারে চট্টগ্রাম সিটি এফসি।",
+      "fetched_at": "2026-12-08T11:32:11.595476+00:00"
+    },
+    {
+      "id": "6cf12836534519279dd316b3",
+      "source": "TechCrunch Startups",
+      "category": "Startups",
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+      "fetched_at": "2026-12-08T11:32:11.595481+00:00"
+    },
+    {
+      "id": "e0c38b64932f2a58591d53c6",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Samsara: Enterprise Core Sales Engineer - DACH",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-dach?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "summary": "Headquarters: Remote - Germany Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Th...",
+      "fetched_at": "2026-12-08T11:32:11.595486+00:00"
+    },
+    {
+      "id": "58eaa4b7147fcd4735abe80a",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "গ্যালিলিওর চার লেন্সের টেলিস্কোপের রহস্য, প্রমাণ মিলল ৪০০ বছরের পুরোনো পাণ্ডুলিপিতে",
+      "url": "https://www.bigganchinta.com/technology/3ibcj7d2fz",
+      "summary": "",
+      "fetched_at": "2026-12-08T11:32:11.595490+00:00"
+    },
+    {
+      "id": "3ed1619279ae4a884be99166",
+      "source": "TechCrunch Startups",
+      "category": "Startups",
+      "title": "Pure raises $12.5 million to build a modern market for precious metals",
+      "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+      "summary": "Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.",
+      "fetched_at": "2026-12-08T11:32:11.595495+00:00"
+    },
+    {
+      "id": "a16910c1b99f5f881999d3cd",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Grafana Labs: Regional Sales Director, Growth (Germany)",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-regional-sales-director-growth-germany?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "summary": "Headquarters: Germany (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and opt...",
+      "fetched_at": "2026-12-08T11:32:11.595500+00:00"
+    },
+    {
+      "id": "2e43f0e3f962b284355e8337",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "কার্যক্রম নিষিদ্ধ যেই দল আছে, সেই দল তো নির্বাচনে আসার কোনো সুযোগ নেই: বিএনপি",
+      "url": "https://www.prothomalo.com/politics/wio7z9nied",
+      "summary": "নজরুল ইসলাম খান বলেন, কালো টাকার ব্যবহার, পেশিশক্তির ব্যবহার দেশের আইন অনুযায়ী বেআইনি। আচরণবিধি লঙ্ঘন করাও বেআইনি হবে। নির্বাচন কমিশনের হাতে ক্ষমতা আগের চেয়ে বেশি।",
+      "fetched_at": "2026-12-08T11:32:11.595504+00:00"
+    },
+    {
+      "id": "0afecc24c2c1d8119173673d",
+      "source": "The Verge",
+      "category": "AI & Tech",
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them o...",
+      "fetched_at": "2026-12-08T11:32:11.595509+00:00"
+    },
+    {
+      "id": "c8ed10dca62416aa5a858d56",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "summary": "Article URL: https://twitter.com/__alpoge__/status/2130080183470411888 Comments URL: https://news.ycombinator.com/item?id=50802204 Points: 320 # Comments: 233",
+      "fetched_at": "2026-12-08T11:32:11.595511+00:00"
+    },
+    {
+      "id": "44f0bce9bfbe249933498f1a",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "১৪ বছর বয়সে অভিনয়ে অভিষেক, ৮২-তেও চিরসবুজ ভারতীয় কিংবদন্তি অভিনেত্রী শর্মিলা ঠাকুর",
+      "url": "https://www.prothomalo.com/video/entertainment/vycqnetkae",
+      "summary": "",
+      "fetched_at": "2026-12-08T11:32:11.595514+00:00"
+    },
+    {
+      "id": "30a7ea5df46914f40a7dfab0",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "১৪ বছর বয়সে অভিনয়ে অভিষেক, ৮২-তেও চিরসবুজ ভারতীয় কিংবদন্তি অভিনেত্রী শর্মিলা ঠাকুর",
+      "url": "https://www.prothomalo.com/video/entertainment/6wkov42t8y",
+      "summary": "",
+      "fetched_at": "2026-12-08T11:32:11.595520+00:00"
+    },
+    {
+      "id": "52ef0be9459b28807a0f6c4c",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "দুর্গম পাহাড়ের পাঁচ কিলোমিটার এলাকাজুড়ে গাঁজা চাষ",
+      "url": "https://www.prothomalo.com/bangladesh/district/vzkgwgjie9",
+      "summary": "লক্ষ্মীছড়ি জোনের অধিনায়ক লেফটেন্যান্ট কর্নেল খান সজিবুল ইসলাম জানান, ভোর ছয়টা থেকে সেনাসদস্যরা অভিযান শুরু করেন। অভিযানে অন্তত ৭০০ কেজি গাঁজা ধ্বংস করা হয়েছে।",
+      "fetched_at": "2026-12-08T11:32:11.595525+00:00"
+    },
+    {
+      "id": "6ec9a17759be7da0fbf24851",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "সাঁতরে তুরাগ নদ পার হওয়ার সময় মারা যাওয়া ৫ জনের পরিচয় শনাক্ত, কার বাড়ি কোথায়",
+      "url": "https://www.prothomalo.com/bangladesh/district/jys5i42xwc",
+      "summary": "গাজীপুরে মাদকবিরোধী অভিযানকালে তুরাগ নদে সাঁতরে পালানোর চেষ্টার সময় মারা যাওয়া পাঁচ ব্যক্তির মরদেহ উদ্ধার করেছে নৌ পুলিশ।",
+      "fetched_at": "2026-12-08T11:32:11.595532+00:00"
+    },
+    {
+      "id": "ee7e2ad88f7580c4b35e97be",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "শিক্ষার সুযোগ সম্প্রসারণে অগ্রগতি, এখন দক্ষতা অর্জনে সহায়তা নিশ্চিত করতে হবে",
+      "url": "https://www.prothomalo.com/education/rxi19iw0u6",
+      "summary": "উচ্চমাধ্যমিক শিক্ষা সম্পন্নের হারে এখনো অনেক পিছিয়ে বাংলাদেশ। ২০২৪ সালে এই হার ছিল মাত্র ৩৮ শতাংশ। দক্ষিণ এশিয়ায় এই হার ৫৭ শতাংশ।",
+      "fetched_at": "2026-12-08T11:32:11.595538+00:00"
+    },
+    {
+      "id": "04bd15d3c9eef9453e37f4c6",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I...",
+      "fetched_at": "2026-12-08T11:32:11.595542+00:00"
+    },
+    {
+      "id": "8dd066ff7cd2e6ff26897ffa",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "ম্যাচ পাতানো ঠেকাতে সিআইডি, এনএসআই ও ডিবির সাহায্য চায় বাফুফে",
+      "url": "https://www.prothomalo.com/sports/football/7kx2853eob",
+      "summary": "আজ বাফুফে ভবনে আলজেরিয়ার রাষ্ট্রদূত আবদেলওয়াহাব সাইদানির সঙ্গে সৌজন্য সাক্ষাৎ শেষে সাংবাদিকদের এসব পরিকল্পনার কথা জানান বাফুফে সভাপতি তাবিথ আউয়াল।",
+      "fetched_at": "2026-12-08T11:32:11.595545+00:00"
+    },
+    {
+      "id": "ab17bb9d201a779254141233",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "কেমন করে উড়তে হয় না—সিজন টু (পর্ব ৩)",
+      "url": "https://www.kishoralo.com/comics/eq2rzviob4",
+      "summary": "তুমি যদি আলোর গতিতে একটা বস্তুর দিকে আগাও, তা আরও নীলচে দেখাবে। আশপাশের সবকিছু বেঁকে সামনে চলে আসবে",
+      "fetched_at": "2026-12-08T11:32:11.595551+00:00"
+    },
+    {
+      "id": "98024a2990f575ba34ff1720",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "‘ডিসকাউন্ট ফেস্ট’ শুরু বৃহস্পতিবার, ছাড় সর্বোচ্চ ৭৫%",
+      "url": "https://www.prothomalo.com/business/economics/e4lnlfv884",
+      "summary": "",
+      "fetched_at": "2026-12-08T11:32:11.595557+00:00"
+    },
+    {
+      "id": "9777569fd574c5d1f6dcc472",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "summary": "2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering ...",
+      "fetched_at": "2026-12-08T11:32:11.595565+00:00"
+    },
+    {
+      "id": "b231cf5410c2136c629ffc70",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "summary": "Article URL: https://carol-lyh.github.io/Jeveration/ Comments URL: https://news.ycombinator.com/item?id=50805459 Points: 40 # Comments: 3",
+      "fetched_at": "2026-12-08T11:32:11.595569+00:00"
+    },
+    {
+      "id": "47ba70ba994dcfd217b522d5",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Asked coding agents to record the problems while working, they recorded nothing",
+      "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+      "summary": "Article URL: https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/ Comments URL: https://news.ycombinator.com/item?id=50805448 Points: 11 # Comments: 0",
+      "fetched_at": "2026-12-08T11:32:11.595573+00:00"
+    },
+    {
+      "id": "98a715748087fa989bc27a54",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "summary": "Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593 Comments URL: https://news.ycombinator.com/item?id=50805124 Points: 0 # Comments: 0",
+      "fetched_at": "2026-12-08T11:32:11.595577+00:00"
+    },
+    {
+      "id": "a70eae46cea5fcb26f69d092",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "summary": "Article URL: https://zhoujingyu.com/nedo/ Comments URL: https://news.ycombinator.com/item?id=50803387 Points: 128 # Comments: 14",
+      "fetched_at": "2026-12-08T11:32:11.595580+00:00"
+    },
+    {
+      "id": "85dd35e6944e8d77791d5606",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "summary": "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ Comments URL: https://news.ycombinator.com/item?id=50803268 Points: 262 # Comments: 140",
+      "fetched_at": "2026-12-08T11:32:11.595584+00:00"
+    },
+    {
+      "id": "30c789f4b134f60615624600",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "summary": "Article URL: https://mrbruh.com/zoom/ Comments URL: https://news.ycombinator.com/item?id=50803168 Points: 221 # Comments: 38",
+      "fetched_at": "2026-12-08T11:32:11.595587+00:00"
+    },
+    {
+      "id": "0d20ccc3de653b233052fe44",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Let's Make a Theremin",
+      "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+      "summary": "Article URL: https://blog.coredump.cx/p/lets-make-a-theremin Comments URL: https://news.ycombinator.com/item?id=50802312 Points: 57 # Comments: 16",
+      "fetched_at": "2026-12-08T11:32:11.595591+00:00"
+    },
+    {
+      "id": "0fa3ec5dbc2c44a1760a9efc",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 290 # Comments: 92",
+      "fetched_at": "2026-12-08T11:32:11.595595+00:00"
+    },
     {
       "id": "7c12f07a543713e976c1c0ef",
       "source": "TechCrunch",
@@ -2063,645 +2702,6 @@
       "url": "https://www.prothomalo.com/video/international/03f7ukyvpc",
       "summary": "",
       "fetched_at": "2026-12-07T01:39:33.644472+00:00"
-    },
-    {
-      "id": "87062a9da26038c5da9decd3",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "Browns' Schwesinger suffers leg fractures, will have season-ending surgery",
-      "url": "https://www.espn.com/nfl/story/_/id/50706420/browns-carson-schwesinger-ankle-carted-vs-bengals",
-      "summary": "Carson Schwesinger suffered tibia and fibula fractures and will have surgery Sunday night.",
-      "fetched_at": "2026-12-07T01:39:33.644482+00:00"
-    },
-    {
-      "id": "1140b1144abf86add4c6ad36",
-      "source": "TechCrunch Startups",
-      "category": "Startups",
-      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger rollup trend",
-      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-      "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
-      "fetched_at": "2026-12-07T01:39:33.644488+00:00"
-    },
-    {
-      "id": "c60ab4dd08cb656c9be5429e",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "দুই শ বছরের পুরোনো প্রেমের গল্প কেন বারবার ফিরে আসে পর্দায়",
-      "url": "https://www.prothomalo.com/entertainment/ott/he4fjyfeum",
-      "summary": "সেই গল্প এবার নতুন করে পর্দায় এনেছে নেটফ্লিক্স। ৩ ডিসেম্বর মুক্তি পেয়েছে ছয় পর্বের সিরিজ ‘প্রাইড অ্যান্ড প্রেজুডিস’।",
-      "fetched_at": "2026-12-07T01:39:33.644496+00:00"
-    },
-    {
-      "id": "9d9dbf4e9e2c178705b76026",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "🏈 Would Kalen DeBoer take Michigan job? Alabama has seen this before",
-      "url": "https://www.espn.com/college-football/story/_/id/50678419/kalen-deboer-alabama-crimson-tide-michigan-wolverines",
-      "summary": "DeBoer wouldn't be the first coach to walk away from the pressure in Tuscaloosa.",
-      "fetched_at": "2026-12-07T01:39:33.644504+00:00"
-    },
-    {
-      "id": "8476592e3c6d2dffb489c513",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "ঢাকার বাতাসে কী কী বিষ মিশে আছে",
-      "url": "https://www.bigganchinta.com/feature/bjrvvbslzn",
-      "summary": "",
-      "fetched_at": "2026-12-07T01:39:33.644517+00:00"
-    },
-    {
-      "id": "cab26e13a39a9919a1435343",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "How all 12 teams can win the CFP and what holds them back",
-      "url": "https://www.espn.com/college-football/story/_/id/50694144/cfp-how-win-title",
-      "summary": "Bill Connelly breaks down each team's path to victory -- and the fatal flaw that could prevent a run.",
-      "fetched_at": "2026-12-07T01:39:33.644522+00:00"
-    },
-    {
-      "id": "d26ab33380386c4cfc48594b",
-      "source": "Grist",
-      "category": "Climate",
-      "title": "The surprising climate benefits of modernizing air traffic control",
-      "url": "https://grist.org/transportation/the-surprising-climate-benefits-of-modernizing-air-traffic-control/",
-      "summary": "",
-      "fetched_at": "2026-12-07T01:39:33.644535+00:00"
-    },
-    {
-      "id": "7f191247b78ebf53ac469d64",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "সড়কপথে বিমানের ছোঁয়া",
-      "url": "https://www.prothomalo.com/fun/v4goj29l5h",
-      "summary": "",
-      "fetched_at": "2026-12-07T01:39:33.644539+00:00"
-    },
-    {
-      "id": "858d3e4503e21f68d4c87daf",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "Anger Index: Not mad, just disappointed with looming CFP expansion",
-      "url": "https://www.espn.com/college-football/story/_/id/50656608/final-anger-index-alabama-indiana-2026",
-      "summary": "This year's 12-team playoff is shockingly fairly balanced. Why are we changing it?",
-      "fetched_at": "2026-12-07T01:39:33.644544+00:00"
-    },
-    {
-      "id": "e20b0f12b65f55c5de777daa",
-      "source": "Grist",
-      "category": "Climate",
-      "title": "Why this Atlantic hurricane season was utterly bonkers — in a good way",
-      "url": "https://grist.org/extreme-weather/why-this-atlantic-hurricane-season-was-utterly-bonkers-in-a-good-way/",
-      "summary": "",
-      "fetched_at": "2026-12-07T01:39:33.644556+00:00"
-    },
-    {
-      "id": "958b90375de256b6b27fecc6",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "২০২৬ সালের সবচেয়ে কমন ১০ পাসওয়ার্ড",
-      "url": "https://www.kishoralo.com/feature/t1c1ibd1it",
-      "summary": "প্রতিবছরই দেখা যায়, শীর্ষ ১০টি পাসওয়ার্ডের তালিকায় তেমন কোনো বদল আসে না। মানুষ অ্যাকাউন্ট খোলার সময় ডিফল্ট পাসওয়ার্ড বদলাতে চায় না, অথবা সবচেয়ে সহজ জিনিসটাই বেছে নেয়",
-      "fetched_at": "2026-12-07T01:39:33.644560+00:00"
-    },
-    {
-      "id": "1629c5ccbcf1fd794315e519",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "College Football Playoff: First look at first round",
-      "url": "https://www.espn.com/college-football/story/_/id/50697026/college-football-playoff-2026-first-round-first-look",
-      "summary": "How all eight teams can win their first-round matchup, plus players to watch.",
-      "fetched_at": "2026-12-07T01:39:33.644566+00:00"
-    },
-    {
-      "id": "6dab789c64cc9e8b38f5a816",
-      "source": "Grist",
-      "category": "Climate",
-      "title": "How the bipartisan permitting bill could drive up natural gas exports",
-      "url": "https://grist.org/energy/how-the-bipartisan-permitting-bill-could-drive-up-natural-gas-exports/",
-      "summary": "",
-      "fetched_at": "2026-12-07T01:39:33.644577+00:00"
-    },
-    {
-      "id": "ebda9705293abf66f688a39b",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "একজন স্কুলশিক্ষককে বাঁচাতে এগিয়ে আসুন",
-      "url": "https://www.prothomalo.com/bangladesh/qj3sl84vxn",
-      "summary": "শিরিন আক্তারকে প্রতি ২১ দিন পরপর থেরাপি দিতে হয়। প্রতিটি থেরাপিতে খরচ প্রায় ১ লাখ ২০ হাজার টাকা। এরই মধ্যে তিনি ৭টি থেরাপি নিয়েছেন।",
-      "fetched_at": "2026-12-07T01:39:33.644581+00:00"
-    },
-    {
-      "id": "3c9e6a3e1877489a0c70f34c",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "Michigan fires Kyle Whittingham: Top candidates and roster priorities",
-      "url": "https://www.espn.com/college-football/story/_/id/50553106/michigan-whittingham-candidates-roster",
-      "summary": "After just one season, Michigan is looking for another head coach. A new administration has a lot of work to do.",
-      "fetched_at": "2026-12-07T01:39:33.644587+00:00"
-    },
-    {
-      "id": "6ba9e4082676bf9774e71b4c",
-      "source": "The Verge",
-      "category": "AI & Tech",
-      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
-      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times n...",
-      "fetched_at": "2026-12-07T01:39:33.644591+00:00"
-    },
-    {
-      "id": "0bc13601d91fdf731c0b0074",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 426 # Comments: 250",
-      "fetched_at": "2026-12-07T01:39:33.644595+00:00"
-    },
-    {
-      "id": "c5d988fec3a4c7b0c778ea16",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-      "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.",
-      "fetched_at": "2026-12-07T01:39:33.644599+00:00"
-    },
-    {
-      "id": "c79a2c19de8da45bacd05794",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "ইরানে হিজাব পরার শর্তে মোটরসাইকেলের লাইসেন্স পাবেন নারীরা",
-      "url": "https://www.prothomalo.com/world/middle-east/7poe4m7xw9",
-      "summary": "ট্রাফিক পুলিশের প্রধান জানিয়েছেন, আগামী ২২ ডিসেম্বর থেকে দেশটিতে নারীদের মোটরসাইকেলের লাইসেন্স দেওয়া শুরু হবে।",
-      "fetched_at": "2026-12-07T01:39:33.644603+00:00"
-    },
-    {
-      "id": "f0000b9590ef805916d74cb0",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-      "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
-      "fetched_at": "2026-12-07T01:39:33.644611+00:00"
-    },
-    {
-      "id": "5f1a15c63d3f710ff8634920",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 766 # Comments: 287",
-      "fetched_at": "2026-12-07T01:39:33.644616+00:00"
-    },
-    {
-      "id": "d3b60745da9f561b1bff2ddc",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-      "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
-      "fetched_at": "2026-12-07T01:39:33.644620+00:00"
-    },
-    {
-      "id": "54798ad5adad7175a2aeb68a",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "summary": "Article URL: https://twitter.com/ns123abc/status/2128911006709457268 Comments URL: https://news.ycombinator.com/item?id=50784182 Points: 339 # Comments: 192",
-      "fetched_at": "2026-12-07T01:39:33.644625+00:00"
-    },
-    {
-      "id": "b7d4c2ee8f5fc8216c20fbc8",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "fetched_at": "2026-12-07T01:39:33.644629+00:00"
-    },
-    {
-      "id": "89dd0640313390d793551e90",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "LLM UI smells and how to avoid them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 715 # Comments: 280",
-      "fetched_at": "2026-12-07T01:39:33.644636+00:00"
-    },
-    {
-      "id": "41747b9c7d07562171780b03",
-      "source": "The Verge",
-      "category": "AI & Tech",
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one bac...",
-      "fetched_at": "2026-12-07T01:39:33.644651+00:00"
-    },
-    {
-      "id": "5dbd521d5f87666717a6639b",
-      "source": "The Verge",
-      "category": "AI & Tech",
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had...",
-      "fetched_at": "2026-12-07T01:39:33.644659+00:00"
-    },
-    {
-      "id": "c37ca57eaf367feaccfbcba2",
-      "source": "Cointelegraph",
-      "category": "Crypto",
-      "title": "Binance announces post-quantum upgrade for blockchain security",
-      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
-      "fetched_at": "2026-12-07T01:39:33.644665+00:00"
-    },
-    {
-      "id": "213d2bad8376b45e56102fe2",
-      "source": "The Verge",
-      "category": "AI & Tech",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph...",
-      "fetched_at": "2026-12-07T01:39:33.644669+00:00"
-    },
-    {
-      "id": "28c095f0c79ea98bb399e743",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Cryptography rumors are getting more specific",
-      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-      "summary": "Article URL: https://www.johndcook.com/blog/2026/12/05/dlp-attack/ Comments URL: https://news.ycombinator.com/item?id=50777765 Points: 265 # Comments: 159",
-      "fetched_at": "2026-12-07T01:39:33.644691+00:00"
-    },
-    {
-      "id": "65f4e56b158dcaf5528da50b",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-      "summary": "Motional's leadership recently discussed the company's strategy for expanding autonomous vehicle services, highlighting the integral role of artificial intelligence in modern transportation. The executive also detailed how their partnership with Hyundai supports the large-scale deployment of robotaxis as they navigate competition from rival firms like Zoox.",
-      "fetched_at": "2026-12-06T19:39:40.203929+00:00"
-    },
-    {
-      "id": "e67e553c8ae2518aabee4fab",
-      "source": "TechCrunch Startups",
-      "category": "Startups",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "summary": "Pangram CEO Max Spero has cautioned users against viewing the company’s AI detection software as a perfectly accurate tool. He emphasized that the technology should not be considered infallible when identifying machine-generated content.",
-      "fetched_at": "2026-12-06T19:40:01.231138+00:00"
-    },
-    {
-      "id": "2df7dfc2809ba1d8323a72b4",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-      "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-      "summary": "Recent analysis examines the procedures used to report potential vulnerabilities that artificial intelligence poses to established cryptographic systems. The discussion focuses on the importance of structured disclosure methods to ensure security frameworks can be updated before risks are exploited. This evaluation seeks to balance transparency with the need to protect sensitive digital infrastructure from emerging technological threats.",
-      "fetched_at": "2026-12-06T19:40:23.261495+00:00"
-    },
-    {
-      "id": "21f9bd6df5a3e2abf6fb7382",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "TXP: Senior QA Automation Engineer  (Playwright)",
-      "url": "https://weworkremotely.com/remote-jobs/txp-senior-qa-automation-engineer-playwright?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "summary": "TXP is seeking a Portugal-based Senior QA Automation Engineer to design and maintain test automation frameworks using Playwright and TypeScript. The role involves developing automated tests for REST APIs and integrating them into CI/CD pipelines to accelerate the software delivery process. The successful candidate will collaborate with cross-functional teams to improve test reliability and define comprehensive testing strategies.",
-      "fetched_at": "2026-12-06T19:40:45.194205+00:00"
-    },
-    {
-      "id": "6a634d8d187f38bc0d254799",
-      "source": "Grist",
-      "category": "Climate",
-      "title": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened.",
-      "url": "https://grist.org/science/100-experts-wargamed-the-collapse-of-a-vital-atlantic-current-this-is-what-happened/",
-      "summary": "A group of 100 specialists recently simulated the global fallout of a collapse in the Atlantic Meridional Overturning Circulation, a critical ocean current system. The exercise revealed that such an event would likely trigger widespread agricultural failure and severe geopolitical instability. Participants concluded that current international governance and infrastructure are largely unprepared to manage the rapid socio-economic disruptions resulting from this climatic shift.",
-      "fetched_at": "2026-12-06T19:41:08.498250+00:00"
-    },
-    {
-      "id": "6d58d1634cfaaa2e140abb4b",
-      "source": "The Daily Star",
-      "category": "Bangladesh News",
-      "title": "Ramisa rape and murder: Sohel Rana mentions new name as charges framed",
-      "url": "https://www.thedailystar.net/news/crime-justice/news/ramisa-rape-and-murder-sohel-rana-mentions-new-name-charges-framed-4187931",
-      "summary": "During the formal charging process for the rape and murder of Ramisa, defendant Sohel Rana implicated an additional individual identified as \"Dollar\" in the crime. The tribunal has scheduled the trial to begin tomorrow following the emergence of this new testimony.",
-      "fetched_at": "2026-12-06T19:41:15.634504+00:00"
-    },
-    {
-      "id": "3ed9db7491a5fb7b6b62d889",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use",
-      "url": "https://www.polygon.com/mouse-work-impressions-switch-2/",
-      "summary": "The multiplayer title Mouse Work utilizes the Switch 2's mouse control functionality, a hardware feature that has seen limited use since the console's release. The game centers its experience around this specific input method to offer a unique control scheme for players.",
-      "fetched_at": "2026-12-06T19:41:37.390672+00:00"
-    },
-    {
-      "id": "39217c524abdff499b1e93fe",
-      "source": "ScienceDaily Health",
-      "category": "Health",
-      "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
-      "summary": "Researchers have identified nocturnal hormone spikes as a primary reason many cases of treatable high blood pressure remain undiagnosed. A newly developed wearable device tracks these nighttime fluctuations, allowing medical professionals to detect abnormalities and intervene earlier. This diagnostic advancement could help prevent serious cardiovascular complications, such as strokes and heart attacks.",
-      "fetched_at": "2026-12-06T19:41:59.624572+00:00"
-    },
-    {
-      "id": "10d4ce2a0faa2ef7d443cb38",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-      "summary": "",
-      "fetched_at": "2026-12-06T19:42:07.869459+00:00"
-    },
-    {
-      "id": "2650e42035e926ac06a7ab3c",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Grafana Labs: Product Marketing Operations Manager | Spain | Remote",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-product-marketing-operations-manager-spain-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "summary": "Headquarters: Spain (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optim...",
-      "fetched_at": "2026-12-06T19:42:16.994466+00:00"
-    },
-    {
-      "id": "b7752948ca64e21b2bdb93f9",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming",
-      "url": "https://www.polygon.com/star-trek-insurrection-underrated-next-generation-movie/",
-      "summary": "Star Trek: Insurrection is streaming free on Pluto TV. Here's why this underrated TNG movie deserves another look.",
-      "fetched_at": "2026-12-06T19:42:21.313348+00:00"
-    },
-    {
-      "id": "3b3bf22e9733d04d0a2bbcab",
-      "source": "ScienceDaily Health",
-      "category": "Health",
-      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-      "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden me...",
-      "fetched_at": "2026-12-06T19:42:25.601898+00:00"
-    },
-    {
-      "id": "2705f9208664d4106772345f",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-      "summary": "Following the release of Spotify Wrapped 2026, several other digital platforms have introduced similar retrospective features for their users. These tools offer summaries of annual activity and engagement across a variety of non-music services.",
-      "fetched_at": "2026-12-06T19:42:33.364062+00:00"
-    },
-    {
-      "id": "c61daac066a987c4662bf0c0",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-      "summary": "Bitcoin prices stabilized after leaders at OpenAI and Anthropic clarified that modern artificial intelligence does not pose an immediate risk to existing encryption standards. These reassurances helped mitigate investor fears that AI advancements could compromise the security protocols protecting digital assets.",
-      "fetched_at": "2026-12-06T19:42:40.907619+00:00"
-    },
-    {
-      "id": "2f013b76eac475decd9ad563",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Grafana Labs: Product Marketing Operations Manager | Ireland | Remote",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-product-marketing-operations-manager-ireland-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "summary": "Headquarters: Republic of Ireland (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents fas...",
-      "fetched_at": "2026-12-06T19:42:56.136168+00:00"
-    },
-    {
-      "id": "3894707c5b8b4f1244bc4075",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
-      "url": "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/",
-      "summary": "Power Rangers: Battle for the Grid got delisted, and its servers are going offline soon",
-      "fetched_at": "2026-12-06T19:42:56.136185+00:00"
-    },
-    {
-      "id": "80cacb944f5b240a919f35e2",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-      "url": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-      "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
-      "fetched_at": "2026-12-06T19:42:56.136189+00:00"
-    },
-    {
-      "id": "6b0cb517a5fa802f35f4efe4",
-      "source": "ScienceDaily Health",
-      "category": "Health",
-      "title": "People who live to 100 share a surprising gut bacteria trait",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
-      "summary": "Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity. Enhancing this activity with engineered bacteria improved metabolic health in aged mice, pointing t...",
-      "fetched_at": "2026-12-06T19:42:56.136194+00:00"
-    },
-    {
-      "id": "263134b6f9c0e515529bb3bf",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Upstart: Senior Product Designer, Growth",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "summary": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimen...",
-      "fetched_at": "2026-12-06T19:42:56.136203+00:00"
-    },
-    {
-      "id": "bfb82c15c059bf9377cea744",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "GTA 6 Proves More Games Need to Embrace Failure",
-      "url": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/",
-      "summary": "GTA 6 lets you fail several key missions and live with the consequences, if you choose",
-      "fetched_at": "2026-12-06T19:42:56.136209+00:00"
-    },
-    {
-      "id": "4c948fdcc740baf7e9c94f8b",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
-      "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-      "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-      "fetched_at": "2026-12-06T19:42:56.136214+00:00"
-    },
-    {
-      "id": "5e44ed0ef368cc21c9e63465",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Upstart: Senior Manager, Whole Loan Trading & First-Line Model Governance",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-manager-whole-loan-trading-first-line-model-governance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "summary": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimen...",
-      "fetched_at": "2026-12-06T19:42:56.136232+00:00"
-    },
-    {
-      "id": "6874dfbdd9908bf075727c13",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "Disney's Latest Flop Had A Troubled Final Year Of Production",
-      "url": "https://www.polygon.com/hexed-troubled-production/",
-      "summary": "Around 80 percent of Disney's Hexed was reportedly reworked earlier this year",
-      "fetched_at": "2026-12-06T19:42:56.136242+00:00"
-    },
-    {
-      "id": "a0fef936c53616ae995c059c",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-      "fetched_at": "2026-12-06T19:42:56.136247+00:00"
-    },
-    {
-      "id": "fba5ec0a2515ebd26ed28244",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Reddit: Senior Forward Deployed Engineer (AI Enablement)",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-forward-deployed-engineer-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit u...",
-      "fetched_at": "2026-12-06T19:42:56.136260+00:00"
-    },
-    {
-      "id": "a1cbd6f6468bdb720f7b1c40",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
-      "url": "https://www.polygon.com/crusader-kings-3-ai-controversy/",
-      "summary": "Crusader Kings 3's game director used generative AI to write events for the Silk & Silver DLC, and then didn't get his work double-checked",
-      "fetched_at": "2026-12-06T19:42:56.136270+00:00"
-    },
-    {
-      "id": "220bfcf7c86cfbcc3542b200",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
-      "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
-      "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
-      "fetched_at": "2026-12-06T19:42:56.136275+00:00"
-    },
-    {
-      "id": "bea6279c87fb830bb66a132a",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Reddit: Senior Director of Design, Search & Feeds",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-director-of-design-search-feeds?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit u...",
-      "fetched_at": "2026-12-06T19:42:56.136287+00:00"
-    },
-    {
-      "id": "1036ea63e3b1afc3dc05537c",
-      "source": "Grist",
-      "category": "Climate",
-      "title": "How disaster response fails to reach the Deaf community",
-      "url": "https://grist.org/equity/how-disaster-response-fails-to-reach-the-deaf-community/",
-      "summary": "",
-      "fetched_at": "2026-12-06T19:42:56.136291+00:00"
-    },
-    {
-      "id": "07858cf912ae09d445bcc7cd",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "Say Goodbye to the JRPG That Changed Everything Before It Leaves Xbox Game Pass",
-      "url": "https://www.polygon.com/final-fantasy-1-leaving-xbox-game-pass-december-2026/",
-      "summary": "Square Enix’s Pixel Remaster version of the original Final Fantasy will leave Microsoft’s subscription service at the end of December.",
-      "fetched_at": "2026-12-06T19:42:56.136298+00:00"
-    },
-    {
-      "id": "b988736a4726a5bee5c663fc",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-      "fetched_at": "2026-12-06T19:42:56.136303+00:00"
-    },
-    {
-      "id": "343e6a09c67275eb195cc2d6",
-      "source": "ScienceDaily Health",
-      "category": "Health",
-      "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
-      "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health a...",
-      "fetched_at": "2026-12-06T19:42:56.136307+00:00"
-    },
-    {
-      "id": "d5f6570fbd56ded59f8fc447",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-      "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-      "summary": "",
-      "fetched_at": "2026-12-06T19:42:56.136317+00:00"
-    },
-    {
-      "id": "874e2798440cdf8944f8b4d5",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Twilio: Sales Compensation Manager",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-sales-compensation-manager?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "summary": "Headquarters: Remote - US Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp; and ...",
-      "fetched_at": "2026-12-06T19:42:56.136322+00:00"
-    },
-    {
-      "id": "333704219f6c9762845f1dba",
-      "source": "Grist",
-      "category": "Climate",
-      "title": "Electric vehicles are now outselling gasoline cars in Europe",
-      "url": "https://grist.org/transportation/electric-vehicles-are-now-outselling-gasoline-cars-in-europe/",
-      "summary": "",
-      "fetched_at": "2026-12-06T19:42:56.136326+00:00"
-    },
-    {
-      "id": "70daf550a01dc6a733ca9fa9",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
-      "url": "https://www.polygon.com/elder-scrolls-6-fan-plays-early/",
-      "summary": "That fan who got to play The Elder Scrolls 6: Sentinel early says Bethesda 'really take pride in and love the stuff they’re making'",
-      "fetched_at": "2026-12-06T19:42:56.136332+00:00"
-    },
-    {
-      "id": "77a0f2f15a4c1710d480e521",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-      "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-      "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-      "fetched_at": "2026-12-06T19:42:56.136337+00:00"
-    },
-    {
-      "id": "492c74cf72e6dc99cc4dda9f",
-      "source": "ScienceDaily Health",
-      "category": "Health",
-      "title": "Popular dairy alternatives could leave you short on four essential nutrients",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201200723.htm",
-      "summary": "Swapping dairy products for plant-based alternatives may come with an overlooked nutritional cost. Researchers from the University of Surrey and Queen’s University Belfast found that even partially replacing milk, yogurt...",
-      "fetched_at": "2026-12-06T19:42:56.136343+00:00"
-    },
-    {
-      "id": "fc1b8778fb56fa01bb266479",
-      "source": "TechCrunch Startups",
-      "category": "Startups",
-      "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
-      "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
-      "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
-      "fetched_at": "2026-12-06T19:42:56.136349+00:00"
-    },
-    {
-      "id": "3152ed8ee2c6e58a002bc04c",
-      "source": "CoinDesk",
-      "category": "Crypto",
-      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-      "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-      "summary": "",
-      "fetched_at": "2026-12-06T19:42:56.136354+00:00"
-    },
-    {
-      "id": "4b4f2d0702bbab425aa50f09",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "Twilio: Principal, Product Manager ( L5)",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-principal-product-manager-l5?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "summary": "Headquarters: Remote - US Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp; and ...",
-      "fetched_at": "2026-12-06T19:42:56.136358+00:00"
     }
   ]
 }
