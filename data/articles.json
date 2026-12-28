@@ -1,8 +1,431 @@
 {
   "site_name": "Global Pulse — Multi-Niche News",
   "site_description": "Automatically updated summaries across 10 topics, refreshed around the clock.",
-  "last_updated": "2026-12-28T01:50:28.073620+00:00",
+  "last_updated": "2026-12-28T09:05:36.696091+00:00",
   "articles": [
+    {
+      "id": "91d24d7e186e63ca8433e95f",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "China warns of crypto mining malware targeting AI developers",
+      "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Chinese authorities have issued a warning regarding malicious software specifically designed to target artificial intelligence developers. The malware is capable of mining dozens of different cryptocurrencies and compromising user credentials on AI-integrated coding platforms such as Claude Code and Cursor.",
+      "fetched_at": "2026-12-28T09:01:14.430025+00:00"
+    },
+    {
+      "id": "f865c657db0cd7a2d61bb977",
+      "source": "Grist",
+      "category": "Climate",
+      "title": "California Governor Gavin Newsom’s complicated climate legacy",
+      "url": "https://grist.org/politics/california-governor-gavin-newsoms-complicated-climate-legacy/",
+      "summary": "Governor Gavin Newsom’s environmental record is defined by a tension between aggressive climate targets and pragmatic energy management. Although he has enacted major policies to phase out gasoline cars and reach carbon neutrality, he has also faced criticism for allowing continued oil drilling and extending the use of natural gas plants. These contradictory actions reflect the difficulty of transitioning a major economy away from fossil fuels while maintaining power grid stability.",
+      "fetched_at": "2026-12-28T09:01:38.585361+00:00"
+    },
+    {
+      "id": "aea0efad49865d7c0bad72cc",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "32 Years Later, Star Trek's Most Important Movie Is Officially Free on Streaming",
+      "url": "https://www.polygon.com/star-trek-generations-streaming-free-december-2026/",
+      "summary": "The 1994 film *Star Trek: Generations* is now available to stream for free on the Pluto TV platform. This installment is notable for featuring a crossover between franchise leads Captain James T. Kirk and Captain Jean-Luc Picard. The movie’s arrival on the service allows viewers to watch the cinematic transition between the original series and the *Next Generation* era without a subscription.",
+      "fetched_at": "2026-12-28T09:01:51.769793+00:00"
+    },
+    {
+      "id": "8aabdbe5a1fcd800e5d0f0d9",
+      "source": "Grist",
+      "category": "Climate",
+      "title": "Congress sped up permitting. Fishing communities fear for their livelihood.",
+      "url": "https://grist.org/regulation/congress-sped-up-permitting-fishing-communities-fear-for-their-livelihood/",
+      "summary": "Recent updates to federal law intended to accelerate the approval process for energy and infrastructure projects have sparked concern among coastal fishing groups. These communities worry that faster environmental reviews may overlook potential damage to marine habitats, threatening both local ecosystems and their economic stability.",
+      "fetched_at": "2026-12-28T09:02:04.145675+00:00"
+    },
+    {
+      "id": "410d8612bc76aeedeb9e7f83",
+      "source": "Polygon",
+      "category": "Gaming",
+      "title": "Steven Spielberg Officially Taking on New Genre for Next Movie",
+      "url": "https://www.polygon.com/steven-spielberg-new-movie-western-heart-in-winter/",
+      "summary": "Steven Spielberg is set to direct his first Western film, titled *The Heart in Winter*. The upcoming project has already secured a prominent cast and is currently scheduled for a 2028 release.",
+      "fetched_at": "2026-12-28T09:02:25.115777+00:00"
+    },
+    {
+      "id": "4add9abf434b7bc53281fbad",
+      "source": "TechCrunch Startups",
+      "category": "Startups",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "summary": "TechCrunch has highlighted 17 emerging companies from its annual Startup Battlefield competition that are focused on the automotive, aerospace, and defense sectors. These startups were selected from a broader group of 200 participants for their innovative contributions to transportation and security technology.",
+      "fetched_at": "2026-12-28T09:02:46.320210+00:00"
+    },
+    {
+      "id": "dd93b359d20180f9acc9f7d6",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+      "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The cryptocurrency sector experienced a significant increase in security breaches during the recent holiday season, with more than a dozen projects targeted within a three-day window. In response to the heightened activity, several Asian banks implemented restrictions or temporary suspensions on their digital banking platforms.",
+      "fetched_at": "2026-12-28T09:02:53.247180+00:00"
+    },
+    {
+      "id": "f2135c1d95a48833ff6d878e",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "Code4AI: Python Coding AI Trainer",
+      "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "summary": "Code4AI has announced a remote contract opportunity for Python developers to refine the coding and reasoning abilities of advanced artificial intelligence systems. Responsibilities include creating challenging programming scenarios and auditing model outputs for technical accuracy, with pay ranging from $55 to $125 per hour.",
+      "fetched_at": "2026-12-28T09:03:17.427241+00:00"
+    },
+    {
+      "id": "e048f8a12c0362d027b3a735",
+      "source": "Grist",
+      "category": "Climate",
+      "title": "How this monster El Niño is scrambling the animal kingdom",
+      "url": "https://grist.org/extreme-weather/how-this-monster-el-nino-is-scrambling-the-animal-kingdom/",
+      "summary": "The current intense El Niño cycle is significantly impacting global wildlife by altering weather patterns and oceanic conditions. These shifts are forcing various species to adjust their migratory routes and feeding habits as their natural environments change rapidly.",
+      "fetched_at": "2026-12-28T09:03:38.707593+00:00"
+    },
+    {
+      "id": "6f0e11ad5c62fbaccbebe352",
+      "source": "TechCrunch Startups",
+      "category": "Startups",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "summary": "TechCrunch has identified 18 leading startups in the food, agriculture, and clean energy sectors following its annual Startup Battlefield competition. These finalists were selected from thousands of international applicants who participated in the pitch contest at the Disrupt event. The selection highlights the most promising new companies currently working on sustainable and environmental technologies.",
+      "fetched_at": "2026-12-28T09:04:01.687599+00:00"
+    },
+    {
+      "id": "fe8b4462f1cb527f5eb4c876",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin declined to the $48,500 level as the digital asset’s anticipated holiday price surge failed to sustain its momentum. This downward trend mirrors historical market behavior, with data showing that the cryptocurrency has lost value during the final week of December in 70% of the last ten years.",
+      "fetched_at": "2026-12-28T09:04:09.234057+00:00"
+    },
+    {
+      "id": "f60c8d0900c7a5af8491e01a",
+      "source": "Grist",
+      "category": "Climate",
+      "title": "How climate change is helping trees fight climate change",
+      "url": "https://grist.org/solutions/how-climate-change-is-helping-trees-fight-climate-change/",
+      "summary": "Increased atmospheric carbon dioxide and warmer temperatures are currently accelerating tree growth in many regions, allowing forests to absorb more carbon than in the past. This process creates a temporary feedback loop that helps mitigate the pace of global warming. However, researchers caution that these gains may eventually be limited by environmental stressors like drought and nutrient scarcity.",
+      "fetched_at": "2026-12-28T09:04:32.027494+00:00"
+    },
+    {
+      "id": "72ce9420494be5c2c588fb14",
+      "source": "The Daily Star",
+      "category": "Bangladesh News",
+      "title": "Doha diary: A historian amid the Iran war",
+      "url": "https://www.thedailystar.net/slow-reads/wisdom/news/doha-diary-historian-amid-the-iran-war-4129306",
+      "summary": "Historian Rila Mukherjee was stranded in Doha for nearly two weeks while traveling from the United States to India in late February 2026. Her journey was interrupted when Qatari airspace closed and commercial flights were suspended following military strikes on Iran. She was eventually able to return home on March 12 after the commencement of evacuation flights.",
+      "fetched_at": "2026-12-28T09:04:54.162107+00:00"
+    },
+    {
+      "id": "21713c3bafd3abfdc1726228",
+      "source": "TechCrunch Startups",
+      "category": "Startups",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "India’s deep tech sector is experiencing a significant funding downturn, with the number of startups securing initial investments falling by 53% in 2026. This trend reflects a disconnect between the nation's technological ambitions and the cautious approach currently taken by venture capitalists. Consequently, many emerging firms are struggling to obtain the capital needed to advance their projects.",
+      "fetched_at": "2026-12-28T09:05:18.184164+00:00"
+    },
+    {
+      "id": "6d4bfd5ac766645edf7b64c3",
+      "source": "Cointelegraph",
+      "category": "Crypto",
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "During 2026, U.S. officials moved forward with specific requirements for stablecoins and digital asset management. Despite these advancements, shifts in legislative leadership have created uncertainty surrounding the potential for more extensive industry reforms in 2027.",
+      "fetched_at": "2026-12-28T09:05:36.695832+00:00"
+    },
+    {
+      "id": "f56dca9383848b3f177aab73",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "রাজবাড়ীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের হামলায় বিএনপির দুই নেতা নিহত",
+      "url": "https://www.prothomalo.com/bangladesh/district/3wtzls0lse",
+      "summary": "এই দুজন হলেন পাংশার ইউনিয়ন বিএনপির সভাপতি মান্নান প্রামাণিক ও বালিয়াকান্দির ইউনিয়ন বিএনপির সভাপতি মাহফুজুর রহমান চুন্নু।",
+      "fetched_at": "2026-12-28T09:05:36.695866+00:00"
+    },
+    {
+      "id": "4953481f727399fabe110fd9",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "ভাঙ্গা এক্সপ্রেসওয়েতে যাত্রী ও বাস কম, দৌলতদিয়ায় গাড়ির অপেক্ষায় ফেরি",
+      "url": "https://www.prothomalo.com/bangladesh/district/tc63kaek4y",
+      "summary": "ভাঙ্গা এক্সপ্রেসওয়েতে ঢাকা থেকে মাদারীপুর-বরিশাল-বরগুনাগামী বাস চলাচল সীমিত। দৌলতদিয়া লঞ্চঘাটে আজ সকাল থেকে তেমন যাত্রী নেই।",
+      "fetched_at": "2026-12-28T09:05:36.695886+00:00"
+    },
+    {
+      "id": "3aa5bd4dcf6cd2d2f159583a",
+      "source": "TechCrunch",
+      "category": "AI & Tech",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "fetched_at": "2026-12-28T09:05:36.695893+00:00"
+    },
+    {
+      "id": "bb1a78b577342899013993b3",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "কিউবায় মার্কিন সামরিক বাহিনীর ‘সফল’ হামলার দাবি ট্রাম্পের",
+      "url": "https://www.prothomalo.com/world/usa/kiubaayy-maarkin-saamrik-baahiniir-sphl-haamlaa",
+      "summary": "কিউবায় মার্কিন সামরিক বাহিনীর সফল হামলা",
+      "fetched_at": "2026-12-28T09:05:36.695903+00:00"
+    },
+    {
+      "id": "4873e30adaaf096f86f5dbd2",
+      "source": "We Work Remotely",
+      "category": "Remote Work",
+      "title": "NoGigiddy:  Entry-Level Account Manager",
+      "url": "https://weworkremotely.com/remote-jobs/nogigiddy-entry-level-account-manager-4?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "summary": "Headquarters: Atlanta, Georgia URL: https://www.nogigiddy.com/ NoGigiddy is seeking a proactive and customer-focused Entry-Level Account Manager to join our remote team. In this role, you will build and maintain relation...",
+      "fetched_at": "2026-12-28T09:05:36.695911+00:00"
+    },
+    {
+      "id": "ae1bfebdc5345450d98d7f8f",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "শিশুদের মেধা ও প্রযুক্তি দক্ষতা বিকাশে ক্রিয়েটিভ জুনিয়র্স ও ইউসিমাস বাংলাদেশ",
+      "url": "https://www.prothomalo.com/technology/oq2o4ldwog",
+      "summary": "শিশুদের মেধা, প্রযুক্তিজ্ঞান ও ভবিষ্যৎ উপযোগী দক্ষতা বিকাশে যৌথভাবে কাজ করবে ক্রিয়েটিভ জুনিয়র্স ও ইউসিমাস বাংলাদেশ।",
+      "fetched_at": "2026-12-28T09:05:36.695916+00:00"
+    },
+    {
+      "id": "b70e16736bab775b0344f1b4",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "দুই প্রজন্মের দুই নায়িকা, মা–মেয়ের মৃত্যু মাত্র এক দিনের ব্যবধানে",
+      "url": "https://www.prothomalo.com/entertainment/hollywood/bv3qf9s0lb",
+      "summary": "বিখ্যাত মায়ের পরিচয়ের আড়াল থেকে বেরিয়ে আসতে চেয়েছিলেন। অথচ জীবনের শেষ দিকে দুজন থাকতেন পাশাপাশি দুই বাড়িতে।",
+      "fetched_at": "2026-12-28T09:05:36.695928+00:00"
+    },
+    {
+      "id": "2abfbd3c008c1651956a0529",
+      "source": "Grist",
+      "category": "Climate",
+      "title": "Could wind and solar reinvigorate this rural Indiana county?",
+      "url": "https://grist.org/economics/could-wind-and-solar-reinvigorate-this-rural-indiana-county/",
+      "summary": "",
+      "fetched_at": "2026-12-28T09:05:36.695936+00:00"
+    },
+    {
+      "id": "d4b05378d846c2c63fc50346",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "হিজবুল্লাহ কমান্ডারকে হত্যার পর লেবাননে ইসরায়েলের একের পর এক হামলা",
+      "url": "https://www.prothomalo.com/world/middle-east/3v5a3789jl",
+      "summary": "লেবাননের পূর্বাঞ্চলের বেকা উপত্যকায় রোববার দফায় দফায় বিমান হামলা চালিয়েছে ইসরায়েল। এলাকাটি ইরান-সমর্থিত সশস্ত্র সংগঠন হিজবুল্লাহর শক্ত ঘাঁটি হিসেবে পরিচিত।",
+      "fetched_at": "2026-12-28T09:05:36.695939+00:00"
+    },
+    {
+      "id": "1535cc676a485e4d4baf3ea9",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "কাতারের ক্রীড়া ইভেন্টে বাংলাদেশের নাম উজ্জ্বল করছেন স্বেচ্ছাসেবকেরা",
+      "url": "https://www.bondhushava.com/feature/1plbp5p8gz",
+      "summary": "প্রয়োজন যথাযথ প্রস্তুতি, দায়িত্বশীলতা, দক্ষতা এবং নিজের কাজের প্রতি আন্তরিকতা। আন্তর্জাতিক আয়োজনে একজন মানুষের আচরণ ও কাজের মাধ্যমে অনেক সময় তাঁর দেশের পরিচয়ও প্রতিফলিত হয়।",
+      "fetched_at": "2026-12-28T09:05:36.695949+00:00"
+    },
+    {
+      "id": "6c7aefcf0f5b358bf32daf8f",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 271 # Comments: 73",
+      "fetched_at": "2026-12-28T09:05:36.695955+00:00"
+    },
+    {
+      "id": "a2df8a47aab5df7f8427fe4c",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "জয়নুল উৎসবে শিল্পের পসরা",
+      "url": "https://www.prothomalo.com/photo/bangladesh/79wmftq04g",
+      "summary": "ঢাকা বিশ্ববিদ্যালয়ের চারুকলা অনুষদ প্রাঙ্গণে চলছে ‘জয়নুল উৎসব ২০২৬’। শিল্পাচার্য জয়নুল আবেদিনের ১১২তম জন্মবার্ষিকী উপলক্ষে আয়োজন করা হয়েছে তিন দিনের এই উৎসব।",
+      "fetched_at": "2026-12-28T09:05:36.695958+00:00"
+    },
+    {
+      "id": "6e7f9231fa40eefc70049113",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "summary": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 m...",
+      "fetched_at": "2026-12-28T09:05:36.695962+00:00"
+    },
+    {
+      "id": "96cd4f685628915eb2a196ac",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "মাঠ ও মাঠের বাইরের এক ডজন গল্প",
+      "url": "https://www.prothomalo.com/lifestyle/6k90axggqh",
+      "summary": "গত ২৩ ডিসেম্বর পর্দা নামলো ইস্পাহানি-প্রথম আলো আন্তবিশ্ববিদ্যালয় ফুটবল টুর্নামেন্টের চতুর্থ আসর। সেই আসরের গুরুত্বপূর্ণ ঘটনাগুলোকে নিয়ে লিখেছেন মাসুদ আলম",
+      "fetched_at": "2026-12-28T09:05:36.695965+00:00"
+    },
+    {
+      "id": "c3a0732a6f01bc3661e9e005",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1105 # Comments: 309",
+      "fetched_at": "2026-12-28T09:05:36.695968+00:00"
+    },
+    {
+      "id": "ffbc231dc2a9b1e0ebc5126c",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "শেখ হাসিনাকে নিয়ে গাড়িবহর পেট্রাপোল ছাড়ছে",
+      "url": "https://www.prothomalo.com/bangladesh/fdk4ld5b6t",
+      "summary": "বাংলাদেশে জুলাই গণ-অভ্যুত্থানে ক্ষমতাচ্যুত ও মানবতাবিরোধী অপরাধে মৃত্যুদণ্ডপ্রাপ্ত শেখ হাসিনা ভারতের পেট্রাপোল ইমিগ্রেশন সেন্টার থেকে ফিরে যাচ্ছেন।",
+      "fetched_at": "2026-12-28T09:05:36.695971+00:00"
+    },
+    {
+      "id": "0b2dff99ffd57a78efc75baa",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "হামলার সাফাইয়ে রুবিও বললেন, কিউবার ড্রোন কর্মসূচি  নিরাপত্তার জন্য হুমকি ছিল",
+      "url": "https://www.prothomalo.com/world/usa/6ogy1xvy8z",
+      "summary": "রুবিওর মা-বাবা কিউবার নাগরিক ছিলেন। কিউবার বিরুদ্ধে কঠোর অবস্থান নেওয়ার দাবি তোলা ব্যক্তিদের মধ্যে তিনি শুরুর দিকে আছেন।",
+      "fetched_at": "2026-12-28T09:05:36.695977+00:00"
+    },
+    {
+      "id": "15245d03ecc9644b3359d435",
+      "source": "The Verge",
+      "category": "AI & Tech",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been work...",
+      "fetched_at": "2026-12-28T09:05:36.695980+00:00"
+    },
+    {
+      "id": "4b8a5a49c46e79e132836e7f",
+      "source": "Hacker News (Best)",
+      "category": "Startups",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 302 # Comments: 257",
+      "fetched_at": "2026-12-28T09:05:36.696000+00:00"
+    },
+    {
+      "id": "7b3b7c122b946997ae466bde",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "আমি কি সত্যিই আমি— শেষ পর্ব",
+      "url": "https://nagorik.prothomalo.com/ayojon/dzirpdhboe",
+      "summary": "রহস্যময় ঘটনাবলির মধ্যে রফিক নিজের অস্তিত্ব ও স্মৃতির সত্যতা নিয়ে সংকটে পড়ে",
+      "fetched_at": "2026-12-28T09:05:36.696003+00:00"
+    },
+    {
+      "id": "eae53c82670a77f47a4dcbb3",
+      "source": "The Verge",
+      "category": "AI & Tech",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about...",
+      "fetched_at": "2026-12-28T09:05:36.696006+00:00"
+    },
+    {
+      "id": "831c6a2d05d4aaa6d9458791",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "আমার স্কুলের শিক্ষক কিশোর আলোর ভক্ত",
+      "url": "https://www.kishoralo.com/letter/zuxutllaag",
+      "summary": "নির্বাচনী পরীক্ষার কারণে বেশ কয়েক মাস তোমাকে পড়া হয়নি। তবে সব সংখ্যাই আমার সংগ্রহে আছে। যদিও এখন পর্যন্ত নভেম্বর সংখ্যা পড়িনি, তবে প্রচ্ছদই বলে দিচ্ছে, এ সংখ্যাও দুর্দান্ত হয়েছে",
+      "fetched_at": "2026-12-28T09:05:36.696010+00:00"
+    },
+    {
+      "id": "914b4f6139afc5d16ca69e2e",
+      "source": "The Verge",
+      "category": "AI & Tech",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live t...",
+      "fetched_at": "2026-12-28T09:05:36.696013+00:00"
+    },
+    {
+      "id": "8fe69d058405b8340359da77",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "সোমালি অভিবাসীদের যুক্তরাষ্ট্র থেকে বহিষ্কারে কেন এতটা উঠেপড়ে লেগেছেন ট্রাম্প",
+      "url": "https://www.prothomalo.com/world/usa/w9r6lzb25q",
+      "summary": "হাজারো সোমালি শরণার্থীকে বহিষ্কারের উদ্যোগে যুক্তরাষ্ট্রের অভিবাসনব্যবস্থায় বড় পরিবর্তনের ইঙ্গিত দিচ্ছেন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প। তিনি পুরো জনগোষ্ঠীকেই দেশটি থেকে দূরে রাখতে চান।",
+      "fetched_at": "2026-12-28T09:05:36.696017+00:00"
+    },
+    {
+      "id": "a2c288bfdac74003c0effdaa",
+      "source": "Prothom Alo",
+      "category": "Bangladesh News",
+      "title": "আলোচনায় নতুন ৮ ‘ধর্ম’, অভিনব বিশ্বাস, দেশে দেশে লাখো অনুসারী",
+      "url": "https://www.prothomalo.com/religion/islam/84jw2nxbns",
+      "summary": "অনেকগুলো প্রতিষ্ঠিত ধর্ম থেকে বেরিয়ে এসেছে, কোনো কোনোটির জন্ম একেবারেই ভিন্ন ধারণা থেকে; ফলে কোন গোষ্ঠী কোন শ্রেণিতে পড়বে, তা নিয়ে গবেষকদের মধ্যে মতপার্থক্য বেশুমার।",
+      "fetched_at": "2026-12-28T09:05:36.696022+00:00"
+    },
+    {
+      "id": "4930e28ab5ef37dda5904a50",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "I'm Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "summary": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way w...",
+      "fetched_at": "2026-12-28T09:05:36.696031+00:00"
+    },
+    {
+      "id": "0dc70f5471c904967e157aab",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "FM Radio Cartridge for Game Boy",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "summary": "Article URL: https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html Comments URL: https://news.ycombinator.com/item?id=51081936 Points: 82 # Comments: 3",
+      "fetched_at": "2026-12-28T09:05:36.696035+00:00"
+    },
+    {
+      "id": "86025471ee9f6922f344dd79",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Time for Anthropic to Build the Tower",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+      "summary": "Article URL: https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/ Comments URL: https://news.ycombinator.com/item?id=51081568 Points: 47 # Comments: 25",
+      "fetched_at": "2026-12-28T09:05:36.696039+00:00"
+    },
+    {
+      "id": "53ad9a4968753df4dc76dbb6",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "summary": "Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 89 # Comments: 7",
+      "fetched_at": "2026-12-28T09:05:36.696042+00:00"
+    },
+    {
+      "id": "a5bce9c60cc248944ed46af7",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "My Little Software Factory",
+      "url": "https://obryant.dev/p/little-software-factory/",
+      "summary": "Article URL: https://obryant.dev/p/little-software-factory/ Comments URL: https://news.ycombinator.com/item?id=51080911 Points: 72 # Comments: 30",
+      "fetched_at": "2026-12-28T09:05:36.696049+00:00"
+    },
+    {
+      "id": "56f835adcffc62a520bca88b",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "summary": "Article URL: https://arxiv.org/abs/2612.32252 Comments URL: https://news.ycombinator.com/item?id=51080492 Points: 100 # Comments: 45",
+      "fetched_at": "2026-12-28T09:05:36.696054+00:00"
+    },
+    {
+      "id": "c9e20842d095fc173323ef89",
+      "source": "Hacker News (Front Page)",
+      "category": "AI & Tech",
+      "title": "Why people don't use RSS readers",
+      "url": "https://dynomight.net/feed-readers/",
+      "summary": "Article URL: https://dynomight.net/feed-readers/ Comments URL: https://news.ycombinator.com/item?id=51080118 Points: 149 # Comments: 61",
+      "fetched_at": "2026-12-28T09:05:36.696058+00:00"
+    },
     {
       "id": "def63e0a1b0e76876ecbde38",
       "source": "TechCrunch",
@@ -2279,429 +2702,6 @@
       "url": "https://www.prothomalo.com/business/6kwd5buy9f",
       "summary": "গোপালগঞ্জে মহাসড়ক অবরোধের কারণে যশোরের বেনাপোল থেকে পণ্য পরিবহন খরচ বেড়ে গেছে।",
       "fetched_at": "2026-12-27T03:26:50.253536+00:00"
-    },
-    {
-      "id": "adc7d140d85e0412290720b4",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "ধর্মীয় অনুভূতিতে আঘাতের অভিযোগ, ‘কিং’ থেকে দৃশ্য বাদ দিয়ে শাহরুখের বার্তা",
-      "url": "https://www.prothomalo.com/entertainment/bollywood/t65rg4m472",
-      "summary": "",
-      "fetched_at": "2026-12-27T03:26:50.253544+00:00"
-    },
-    {
-      "id": "49bcf0738c65d9a822c1b969",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "বাবার কথা রাখতে চার দশক ধরে ছয় ভাইয়ের যৌথ পরিবার, রান্নাও হয় একই হাঁড়িতে",
-      "url": "https://www.prothomalo.com/bangladesh/district/ob0r5krnsg",
-      "summary": "পরিবারের সদস্য ও দুই দোকানের কর্মচারী মিলিয়ে প্রতিদিন অন্তত ২০ জনের রান্না হয় একই হাঁড়িতে।",
-      "fetched_at": "2026-12-27T03:26:50.253551+00:00"
-    },
-    {
-      "id": "3810ade20e009744b6081e60",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "রেড ব্রাইড থেকে গাউন গ্ল্যাম: লালে লাল ১৬ তারকার পার্সোনাল রেড কার্পেট লুক",
-      "url": "https://www.haal.fashion/celeb/look/lsnno8nth2",
-      "summary": "লাল মানেই অন্য রকম আকর্ষণ। আর সেই লালে লাল তারকাদের ব্রাইডাল লুক থেকে শুরু করে গাউন গ্ল্যাম দেখে মনে হচ্ছে এ যেন তাঁদের পার্সোনাল রেড কার্পেট।",
-      "fetched_at": "2026-12-27T03:26:50.253558+00:00"
-    },
-    {
-      "id": "ee33e837809dbee1a1906585",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "ভূমি মন্ত্রণালয়ে ৩০২ পদে চাকরি, জেনে নিন আবেদনের পূর্ণাঙ্গ নিয়ম",
-      "url": "https://www.prothomalo.com/chakri/chakri-suggestion/eke8u2w4j9",
-      "summary": "",
-      "fetched_at": "2026-12-27T03:26:50.253565+00:00"
-    },
-    {
-      "id": "cb60360b15e54ff5a8469967",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "হাকালুকিতে বন্দুক দিয়ে পাখি শিকারের ভিডিও ভাইরাল",
-      "url": "https://www.prothomalo.com/video/bangladesh/lkmcjlyamd",
-      "summary": "",
-      "fetched_at": "2026-12-27T03:26:50.253572+00:00"
-    },
-    {
-      "id": "b8a2db4ef8be02bfc5364245",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "ফুল ছিঁড়লে জরিমানা দিতে হয় যে বাগানে",
-      "url": "https://www.prothomalo.com/photo/bangladesh/pva56u6gui",
-      "summary": "",
-      "fetched_at": "2026-12-27T03:26:50.253579+00:00"
-    },
-    {
-      "id": "12353a65160577451d6a9494",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "২০২৭ সালে কত বিদেশি শিক্ষার্থী নেবে, জানাল অস্ট্রেলিয়া",
-      "url": "https://www.prothomalo.com/education/higher-education/av64emz6ys",
-      "summary": "অস্ট্রেলিয়া ২০২৭ সালে ২ লাখ ৯৫ হাজার আন্তর্জাতিক শিক্ষার্থী ভর্তির পরিকল্পনা করেছে, তবে ভিসা প্রক্রিয়ায় চ্যালেঞ্জ রয়েছে।",
-      "fetched_at": "2026-12-27T03:26:50.253587+00:00"
-    },
-    {
-      "id": "99532ddc753961a6c3229866",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 272 # Comments: 64",
-      "fetched_at": "2026-12-27T03:26:50.253595+00:00"
-    },
-    {
-      "id": "c6271e2015cc6459e05528f7",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Ask HN: How Would AI Smell?",
-      "url": "https://news.ycombinator.com/item?id=51069669",
-      "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology? Comments URL: https://...",
-      "fetched_at": "2026-12-27T03:26:50.253600+00:00"
-    },
-    {
-      "id": "0cf05dc7092fbe0e59cf8fb0",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Show HN: An ESP32 Car Gauge",
-      "url": "https://github.com/zhengnanli/round-gauge",
-      "summary": "Article URL: https://github.com/zhengnanli/round-gauge Comments URL: https://news.ycombinator.com/item?id=51069573 Points: 4 # Comments: 0",
-      "fetched_at": "2026-12-27T03:26:50.253604+00:00"
-    },
-    {
-      "id": "2b2280151f0b614b19c1f743",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Is by humans, for humans and about humans – statement of purpose",
-      "url": "https://sic.pm/about/purpose/",
-      "summary": "Article URL: https://sic.pm/about/purpose/ Comments URL: https://news.ycombinator.com/item?id=51069310 Points: 18 # Comments: 1",
-      "fetched_at": "2026-12-27T03:26:50.253609+00:00"
-    },
-    {
-      "id": "528c56e2dd5cdc310c8cb993",
-      "source": "Hacker News (Best)",
-      "category": "Startups",
-      "title": "Roughly Here: Finds where you are from network delay alone",
-      "url": "https://roughlyhere.com/",
-      "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 239 # Comments: 102",
-      "fetched_at": "2026-12-27T03:26:50.253613+00:00"
-    },
-    {
-      "id": "9d8a925cc3d1c38ea32aa2fc",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
-      "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
-      "summary": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/ Comments URL: https://news.ycombinator.com/item?id=51068653 Points: 51 # Comments: 16",
-      "fetched_at": "2026-12-27T03:26:50.253617+00:00"
-    },
-    {
-      "id": "ac456337d0c0e998abc0b7ef",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "The Art of the Holzhausen",
-      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-      "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 37 # Comments: 7",
-      "fetched_at": "2026-12-27T03:26:50.253621+00:00"
-    },
-    {
-      "id": "023fd31134235a17cf309e72",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 129 # Comments: 28",
-      "fetched_at": "2026-12-27T03:26:50.253628+00:00"
-    },
-    {
-      "id": "e04ad0c8f7740884aa5454b9",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 13 # Comments: 0",
-      "fetched_at": "2026-12-27T03:26:50.253634+00:00"
-    },
-    {
-      "id": "1ff1a63024ef9957123cdd3a",
-      "source": "Hacker News (Front Page)",
-      "category": "AI & Tech",
-      "title": "How BART Works",
-      "url": "https://gaissmai.github.io/bart/",
-      "summary": "Article URL: https://gaissmai.github.io/bart/ Comments URL: https://news.ycombinator.com/item?id=51062572 Points: 14 # Comments: 7",
-      "fetched_at": "2026-12-27T03:26:50.253640+00:00"
-    },
-    {
-      "id": "ad987596d1938c825f88f93a",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "summary": "Recent reports indicate that North Korean hackers gained access to the systems of several Binance employees using social engineering and AI-driven techniques. This infiltration occurred prior to a massive security breach at the cryptocurrency exchange that resulted in billions of dollars in losses.",
-      "fetched_at": "2026-12-26T23:13:49.864558+00:00"
-    },
-    {
-      "id": "881657c54bd8f6a71f4b4bdf",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
-      "url": "https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/",
-      "summary": "Nicolas Cage has plenty of movies that deserved better. And one has found streaming success on Netflix.",
-      "fetched_at": "2026-12-26T23:13:54.238874+00:00"
-    },
-    {
-      "id": "05b71b8d4433416b25aa7e89",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-      "fetched_at": "2026-12-26T23:14:05.080559+00:00"
-    },
-    {
-      "id": "d01f4727b1861a0bd138999d",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "Pistons' Cunningham to miss at least two more weeks with knee injury",
-      "url": "https://www.espn.com/nba/story/_/id/50886862/pistons-star-cade-cunningham-miss-least-two-more-weeks",
-      "summary": "Pistons star Cade Cunningham will miss at least two more weeks while he recovers from right knee tendinopathy, the team announced Saturday.",
-      "fetched_at": "2026-12-26T23:14:24.352923+00:00"
-    },
-    {
-      "id": "8e92f144d0ce6d247bd5692d",
-      "source": "TechCrunch",
-      "category": "AI & Tech",
-      "title": "It’s a tough time for influencers",
-      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-      "fetched_at": "2026-12-26T23:14:43.564700+00:00"
-    },
-    {
-      "id": "a0ca5e205e05e55602658979",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "'Avengers: Doomsday' Directors Reveal Why Female X-Men Took a Backseat Against Doom",
-      "url": "https://www.polygon.com/avengers-doomsday-director-on-female-x-men/",
-      "summary": "The new film 'Avengers: Doomsday' had a problem with female characters. Where were the female X-Men heroes?",
-      "fetched_at": "2026-12-26T23:14:47.816057+00:00"
-    },
-    {
-      "id": "7d2bcc8462840cea71562d5c",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "Short-handed Giants will be without Banks, Adebo against Lions on MNF",
-      "url": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
-      "summary": "The New York Giants, who are closing in on an NFC East title, will be without their three top cornerbacks Monday night against the potent Detroit Lions after Deonte Banks and Paulson Adebo were ruled out because of injur...",
-      "fetched_at": "2026-12-26T23:14:52.137202+00:00"
-    },
-    {
-      "id": "bbc21c20b3f6f92eda2d5462",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "Batman's New Movie Makes a (Very) R-Rated Change from the Comics",
-      "url": "https://www.polygon.com/batman-knightquest-jim-krieg-interview-bane/",
-      "summary": "“It shows how powerful and savage he is.”",
-      "fetched_at": "2026-12-26T23:14:56.467110+00:00"
-    },
-    {
-      "id": "e4bbc526e40ec74694990997",
-      "source": "MarketWatch Top Stories",
-      "category": "Finance",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "summary": "An early retiree with $5 million in assets and no debt reports experiencing a psychological barrier when it comes to discretionary spending. Despite having significant financial security, the individual finds that business-class airfare is the only luxury expense they can comfortably justify.",
-      "fetched_at": "2026-12-26T23:15:03.794866+00:00"
-    },
-    {
-      "id": "c6a9c418500f9b1dd2f1edef",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "Kearse rooting for Jets' Bailey to break his rookie sack record",
-      "url": "https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record",
-      "summary": "Jevon Kearse is amazed that his single-season sack record for rookies has stood for 26 seasons, and now he's ready to hand it off. His message to Jets edge rusher David Bailey: Come get it, kid.",
-      "fetched_at": "2026-12-26T23:15:08.025266+00:00"
-    },
-    {
-      "id": "fc4390ba8de092ea9daacf32",
-      "source": "Polygon",
-      "category": "Gaming",
-      "title": "Marvel is Officially Rebooting The Hulk in 2027",
-      "url": "https://www.polygon.com/hulk-new-series-2027-free-comic-book-day/",
-      "summary": "Marvel has officially announced an all-new Hulk series coming in 2027 after the fallout of the Infernal Hulk saga",
-      "fetched_at": "2026-12-26T23:15:12.328669+00:00"
-    },
-    {
-      "id": "8106549fb2383921c9716384",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "Travel-weary Trent held scoreless in Blazers debut after being released by Bucks",
-      "url": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks",
-      "summary": "Gary Trent Jr. was held scoreless in his first game for the Trail Blazers on Saturday after being released by the Bucks.",
-      "fetched_at": "2026-12-26T23:15:16.570907+00:00"
-    },
-    {
-      "id": "5263d74e5de483659ba75bc0",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "Georgia starting safety Dinkins arrested on misdemeanor speeding charges",
-      "url": "https://www.espn.com/college-football/story/_/id/50884444/georgia-rasean-dinkins-arrested-misdemeanor-speeding-charges",
-      "summary": "Georgia starting safety Rasean Dinkins was arrested on misdemeanor speeding charges on Friday, according to online jail records.",
-      "fetched_at": "2026-12-26T23:15:20.797321+00:00"
-    },
-    {
-      "id": "40b327ea114c4a182f21bd55",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "Sources: QB Joseph re-signs with Badgers after 21-TD season",
-      "url": "https://www.espn.com/college-football/story/_/id/50884502/sources-wisconsin-colton-joseph-reach-deal-27-season",
-      "summary": "Wisconsin QB Colton Joseph, who accounted for 21 touchdowns this season, has agreed to a new deal to return to the Badgers in 2027, sources told ESPN.",
-      "fetched_at": "2026-12-26T23:15:25.046545+00:00"
-    },
-    {
-      "id": "c5091f064a962617ac5b711c",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "Bengals RB Brown inactive vs. Colts; Perine to serve as primary option",
-      "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
-      "summary": "Bengals running back Chase Brown is inactive for Saturday's game against the Colts, and Samaje Perine will serve as the primary option in the backfield.",
-      "fetched_at": "2026-12-26T23:15:25.327640+00:00"
-    },
-    {
-      "id": "9de8a04eccee4cd47d0d8b3a",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "Northwestern breaks up fourth-down pass to hold off Virginia in Pinstripe Bowl",
-      "url": "https://www.espn.com/college-football/story/_/id/50886318/northwestern-stout-defense-stop-virginia-pinstripe-bowl",
-      "summary": "Alijah Jones broke up a fourth-down pass by Beau Pribula with 1:13 remaining and Northwestern hung on for a 20-14 victory over Virginia on Saturday afternoon in the Pinstripe Bowl.",
-      "fetched_at": "2026-12-26T23:15:25.327686+00:00"
-    },
-    {
-      "id": "e6333cbd4eb315fb438932ea",
-      "source": "Grist",
-      "category": "Climate",
-      "title": "The EPA is shutting down a key tool to fight climate change and pollution",
-      "url": "https://grist.org/accountability/the-epa-is-shutting-down-a-key-tool-to-fight-climate-change-and-pollution/",
-      "summary": "",
-      "fetched_at": "2026-12-26T23:15:25.327700+00:00"
-    },
-    {
-      "id": "58578085c997d867340f18e7",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "শীতের সকালে ঘুম ভাঙতে কষ্ট হয়? ভোরের অলসতা কাটাতে নবীজির ৩ অভ্যাস",
-      "url": "https://www.prothomalo.com/religion/islam/erdxxfhdcc",
-      "summary": "সূর্যের আলো কম থাকায় কারও কারও ঘুম বেশি পায়, কাজে মন বসে না বা অকারণে মন ভারী লাগে। আধুনিক মনোবিজ্ঞানে একে মৌসুমি অবসাদ বলা হয়।",
-      "fetched_at": "2026-12-26T23:15:25.327706+00:00"
-    },
-    {
-      "id": "f75a24f9a330eb3a2fa060ba",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "🎄 NBA Christmas games: Reasons for hope, concern for 10 contenders",
-      "url": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
-      "summary": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings.",
-      "fetched_at": "2026-12-26T23:15:25.327719+00:00"
-    },
-    {
-      "id": "fe2d38b925910addcd93cf77",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "হাটহাজারীতে নিষিদ্ধ ছাত্রলীগের মিছিল ঘিরে ছাত্রদলের সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গোলাগুলি",
-      "url": "https://www.prothomalo.com/bangladesh/district/cvsbkzuu7n",
-      "summary": "শনিবার দিবাগত রাত ১২টা থেকে রাত দুইটা পর্যন্ত চট্টগ্রাম বিশ্ববিদ্যালয়ের ১ নম্বর রেলগেট এলাকায় থেমে থেমে ককটেল বিস্ফোরণ ও গুলির শব্দ শোনা যায়। এ প্রতিবেদন লেখা পর্যন্তও ওই এলাকায় ককটেল বিস্ফোরণ ও গোলাগুলি চলছিল।",
-      "fetched_at": "2026-12-26T23:15:25.327736+00:00"
-    },
-    {
-      "id": "d2f0788c449bd7906a939e78",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "Our guide to NFL Week 16 games: Matchup previews, predictions, picks and nuggets",
-      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-      "summary": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 12 remaining games this week.",
-      "fetched_at": "2026-12-26T23:15:25.327747+00:00"
-    },
-    {
-      "id": "9e66f763285fee9588b4f011",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "রাজধানীতে পৃথক এলাকায় দুজনকে হত্যা",
-      "url": "https://www.prothomalo.com/bangladesh/crime/z4rmcuw9mh",
-      "summary": "নিহত ব্যক্তিরা হলেন শেরেবাংলা নগর এলাকার আলমগীর হোসেন লিটন ও কোতোয়ালি এলাকার মজিবর রহমান। তবে এসব ঘটনায় জড়িত কাউকে গ্রেপ্তার করতে পারেনি পুলিশ।",
-      "fetched_at": "2026-12-26T23:15:25.327764+00:00"
-    },
-    {
-      "id": "7421d999d60652d59bd2f4d4",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "Predictions for Week 16: We picked upsets, sleepers, TD scorers and more",
-      "url": "https://www.espn.com/nfl/story/_/id/50867345/week-16-predictions-upsets-touchdowns-stats-2026",
-      "summary": "Touchdowns for T.J. Hockenson and Isaiah Likely? An upset for the Steelers? Let's predict 12 things.",
-      "fetched_at": "2026-12-26T23:15:25.327770+00:00"
-    },
-    {
-      "id": "8e47c92d70f52f36548bd43a",
-      "source": "TechCrunch Startups",
-      "category": "Startups",
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "fetched_at": "2026-12-26T23:15:25.327776+00:00"
-    },
-    {
-      "id": "2469cf29a60db6ca7784e5e0",
-      "source": "We Work Remotely",
-      "category": "Remote Work",
-      "title": "TRM Labs: Senior / Staff Threat Intelligence Analyst, Hacks",
-      "url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-staff-threat-intelligence-analyst-hacks?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "summary": "Headquarters: United States URL: https://www.trmlabs.com/ About the Role When a protocol is drained, or an exchange is compromised, our customers need to know within minutes or hours which addresses to block and where th...",
-      "fetched_at": "2026-12-26T23:15:25.327784+00:00"
-    },
-    {
-      "id": "16bb00795b460a77f38a059b",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "প্রথম আলোর দগ্ধ ভবনে শিল্পের আলো,\nরেশ থেকে যাবে বহুদিন",
-      "url": "https://www.prothomalo.com/bangladesh/a88g14sp5z",
-      "summary": "",
-      "fetched_at": "2026-12-26T23:15:25.327791+00:00"
-    },
-    {
-      "id": "f4b2101b28ebe4e74769812e",
-      "source": "ScienceDaily Health",
-      "category": "Health",
-      "title": "Eating less sugar early in life may protect your mental health for decades",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
-      "summary": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression. People exposed to sugar restriction...",
-      "fetched_at": "2026-12-26T23:15:25.327796+00:00"
-    },
-    {
-      "id": "9e5b0aebabb1742e89871a7f",
-      "source": "ESPN Top Headlines",
-      "category": "Sports",
-      "title": "NFL Saturday inactives watch: Chase Brown ruled out",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
-      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-      "fetched_at": "2026-12-26T23:15:25.327800+00:00"
-    },
-    {
-      "id": "d0c6a54f3c77bcfbd8a5f84c",
-      "source": "Prothom Alo",
-      "category": "Bangladesh News",
-      "title": "বিভিন্ন জেলা থেকে নেতা–কর্মীরা জড়ো হচ্ছেন গোপালগঞ্জে, হামলায় অংশ নিচ্ছেন আশেপাশের জেলাতেও",
-      "url": "https://www.prothomalo.com/bangladesh/2isc9isysi",
-      "summary": "",
-      "fetched_at": "2026-12-26T23:15:25.327815+00:00"
-    },
-    {
-      "id": "bfe63834ee0cfe6b7984ef7b",
-      "source": "ScienceDaily Health",
-      "category": "Health",
-      "title": "Ozempic may become less effective every time you stop and restart it",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
-      "summary": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even a...",
-      "fetched_at": "2026-12-26T23:15:25.327819+00:00"
     }
   ]
 }
